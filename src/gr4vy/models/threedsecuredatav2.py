@@ -17,51 +17,67 @@ from typing_extensions import NotRequired, TypedDict
 
 
 class ThreeDSecureDataV2TypedDict(TypedDict):
-    cavv: str
-    r"""The cardholder authentication value or AAV."""
-    eci: str
-    r"""The ecommerce indicator for the 3DS transaction."""
     version: str
     r"""The version of 3-D Secure that was used."""
     directory_response: str
     r"""For 3-D Secure version 1, the enrolment response. For 3-D Secure version 2 and above, the transaction status from the `ARes`."""
-    directory_transaction_id: str
-    r"""The transaction identifier."""
     scheme: NotRequired[Nullable[CardScheme]]
     r"""The scheme/brand of the card that is used for 3-D Secure."""
+    cavv: NotRequired[Nullable[str]]
+    r"""The cardholder authentication value or AAV. May be null or omitted when `directory_response` is `I`."""
+    eci: NotRequired[Nullable[str]]
+    r"""The ecommerce indicator for the 3DS transaction. May be null or omitted when `directory_response` is `I`."""
     authentication_response: NotRequired[Nullable[str]]
     r"""The transaction status after a the 3DS challenge. This will be null in case of a frictionless 3DS flow."""
+    directory_transaction_id: NotRequired[Nullable[str]]
+    r"""The transaction identifier. May be null or omitted when `directory_response` is `I`."""
 
 
 class ThreeDSecureDataV2(BaseModel):
-    cavv: str
-    r"""The cardholder authentication value or AAV."""
-
-    eci: str
-    r"""The ecommerce indicator for the 3DS transaction."""
-
     version: str
     r"""The version of 3-D Secure that was used."""
 
     directory_response: str
     r"""For 3-D Secure version 1, the enrolment response. For 3-D Secure version 2 and above, the transaction status from the `ARes`."""
-
-    directory_transaction_id: str
-    r"""The transaction identifier."""
 
     scheme: OptionalNullable[CardScheme] = UNSET
     r"""The scheme/brand of the card that is used for 3-D Secure."""
 
+    cavv: OptionalNullable[str] = UNSET
+    r"""The cardholder authentication value or AAV. May be null or omitted when `directory_response` is `I`."""
+
+    eci: OptionalNullable[str] = UNSET
+    r"""The ecommerce indicator for the 3DS transaction. May be null or omitted when `directory_response` is `I`."""
+
     authentication_response: OptionalNullable[str] = UNSET
     r"""The transaction status after a the 3DS challenge. This will be null in case of a frictionless 3DS flow."""
+
+    directory_transaction_id: OptionalNullable[str] = UNSET
+    r"""The transaction identifier. May be null or omitted when `directory_response` is `I`."""
 
     @model_serializer(mode="wrap")
     def _serialize_model_with_info(self, handler, info):
         return serialize_with_info(self.serialize_model, handler, info)
 
     def serialize_model(self, handler):
-        optional_fields = set(["scheme", "authentication_response"])
-        nullable_fields = set(["scheme", "authentication_response"])
+        optional_fields = set(
+            [
+                "scheme",
+                "cavv",
+                "eci",
+                "authentication_response",
+                "directory_transaction_id",
+            ]
+        )
+        nullable_fields = set(
+            [
+                "scheme",
+                "cavv",
+                "eci",
+                "authentication_response",
+                "directory_transaction_id",
+            ]
+        )
         exclude_none = current_exclude_none()
         skip_filtered = exclude_none is False or current_filtered_dump()
         serialized = handler(self)

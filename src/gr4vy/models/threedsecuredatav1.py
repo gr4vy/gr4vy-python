@@ -17,14 +17,14 @@ from typing_extensions import NotRequired, TypedDict
 
 
 class ThreeDSecureDataV1TypedDict(TypedDict):
-    cavv: str
-    r"""The cardholder authentication value or AAV."""
-    eci: str
-    r"""The ecommerce indicator for the 3DS transaction."""
     version: str
     r"""The version of 3-D Secure that was used."""
     directory_response: str
     r"""For 3-D Secure version 1, the enrolment response. For 3-D Secure version 2 and above, the transaction status from the `ARes`."""
+    cavv: str
+    r"""The cardholder authentication value or AAV."""
+    eci: str
+    r"""The ecommerce indicator for the 3DS transaction."""
     authentication_response: str
     r"""The response for the 3DS authentication call."""
     cavv_algorithm: str
@@ -36,17 +36,17 @@ class ThreeDSecureDataV1TypedDict(TypedDict):
 
 
 class ThreeDSecureDataV1(BaseModel):
-    cavv: str
-    r"""The cardholder authentication value or AAV."""
-
-    eci: str
-    r"""The ecommerce indicator for the 3DS transaction."""
-
     version: str
     r"""The version of 3-D Secure that was used."""
 
     directory_response: str
     r"""For 3-D Secure version 1, the enrolment response. For 3-D Secure version 2 and above, the transaction status from the `ARes`."""
+
+    cavv: str
+    r"""The cardholder authentication value or AAV."""
+
+    eci: str
+    r"""The ecommerce indicator for the 3DS transaction."""
 
     authentication_response: str
     r"""The response for the 3DS authentication call."""
