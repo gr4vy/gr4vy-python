@@ -21,7 +21,7 @@ from typing import Literal, Union
 from typing_extensions import NotRequired, TypedDict
 
 
-Frequency = Union[
+DlocalPIXSubscriptionOptionsFrequency = Union[
     Literal[
         "WEEKLY",
         "MONTHLY",
@@ -35,36 +35,36 @@ r"""Indicates the frequency unit for the subscription. Allowed values are: `WEEK
 
 
 class DlocalPIXSubscriptionOptionsTypedDict(TypedDict):
-    frequency: Frequency
+    frequency: DlocalPIXSubscriptionOptionsFrequency
     r"""Indicates the frequency unit for the subscription. Allowed values are: `WEEKLY`, `MONTHLY`, `QUARTERLY`, `SEMI_ANNUAL`, `ANNUAL`."""
+    start_date: NotRequired[Nullable[str]]
+    r"""Defines subscription start date. Must be provided in ISO 8601 format (`YYYY-MM-DD`). If not specified, the default is the current date."""
+    end_date: NotRequired[Nullable[str]]
+    r"""Defines subscription expiration date. Must be provided in ISO 8601 format (`YYYY-MM-DD`). If not provided, the subscription will not expire."""
     amount: NotRequired[Nullable[DlocalPIXSubscriptionAmountOptionsTypedDict]]
     r"""Passes `subscription.amount` to the dLocal API for those connectors that need it."""
-    start_date: NotRequired[Nullable[str]]
-    r"""Defines subscription start date. Must be provided in ISO 8601 format `(YYYY-MM-DD`). If not specified, The default is the current date."""
-    end_date: NotRequired[Nullable[str]]
-    r"""Defines subscription expiration date. Must be provided in ISO 8601 format `(YYYY-MM-DD`). If not provided, the subscription will not expire."""
 
 
 class DlocalPIXSubscriptionOptions(BaseModel):
-    frequency: Frequency
+    frequency: DlocalPIXSubscriptionOptionsFrequency
     r"""Indicates the frequency unit for the subscription. Allowed values are: `WEEKLY`, `MONTHLY`, `QUARTERLY`, `SEMI_ANNUAL`, `ANNUAL`."""
+
+    start_date: OptionalNullable[str] = UNSET
+    r"""Defines subscription start date. Must be provided in ISO 8601 format (`YYYY-MM-DD`). If not specified, the default is the current date."""
+
+    end_date: OptionalNullable[str] = UNSET
+    r"""Defines subscription expiration date. Must be provided in ISO 8601 format (`YYYY-MM-DD`). If not provided, the subscription will not expire."""
 
     amount: OptionalNullable[DlocalPIXSubscriptionAmountOptions] = UNSET
     r"""Passes `subscription.amount` to the dLocal API for those connectors that need it."""
-
-    start_date: OptionalNullable[str] = UNSET
-    r"""Defines subscription start date. Must be provided in ISO 8601 format `(YYYY-MM-DD`). If not specified, The default is the current date."""
-
-    end_date: OptionalNullable[str] = UNSET
-    r"""Defines subscription expiration date. Must be provided in ISO 8601 format `(YYYY-MM-DD`). If not provided, the subscription will not expire."""
 
     @model_serializer(mode="wrap")
     def _serialize_model_with_info(self, handler, info):
         return serialize_with_info(self.serialize_model, handler, info)
 
     def serialize_model(self, handler):
-        optional_fields = set(["amount", "start_date", "end_date"])
-        nullable_fields = set(["amount", "start_date", "end_date"])
+        optional_fields = set(["start_date", "end_date", "amount"])
+        nullable_fields = set(["start_date", "end_date", "amount"])
         exclude_none = current_exclude_none()
         skip_filtered = exclude_none is False or current_filtered_dump()
         serialized = handler(self)
