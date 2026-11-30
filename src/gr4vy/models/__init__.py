@@ -479,18 +479,19 @@ if TYPE_CHECKING:
     )
     from .dlocalpixsubscriptionoptions import (
         DlocalPIXSubscriptionOptions,
+        DlocalPIXSubscriptionOptionsFrequency,
         DlocalPIXSubscriptionOptionsTypedDict,
-        Frequency,
     )
     from .dlocalupioptions import DlocalUPIOptions, DlocalUPIOptionsTypedDict
-    from .dlocalupirecurringinfooptions import (
-        DlocalUPIRecurringInfoOptions,
-        DlocalUPIRecurringInfoOptionsTypedDict,
-        SubscriptionFrequencyUnit,
+    from .dlocalupisubscriptionamountoptions import (
+        DlocalUPISubscriptionAmountOptions,
+        DlocalUPISubscriptionAmountOptionsType,
+        DlocalUPISubscriptionAmountOptionsTypedDict,
     )
-    from .dlocalupiwalletoptions import (
-        DlocalUPIWalletOptions,
-        DlocalUPIWalletOptionsTypedDict,
+    from .dlocalupisubscriptionoptions import (
+        DlocalUPISubscriptionOptions,
+        DlocalUPISubscriptionOptionsFrequency,
+        DlocalUPISubscriptionOptionsTypedDict,
     )
     from .dlocalwalletoptions import DlocalWalletOptions, DlocalWalletOptionsTypedDict
     from .ecommpayoptions import EcommpayOptions, EcommpayOptionsTypedDict
@@ -1996,13 +1997,16 @@ __all__ = [
     "DlocalPIXSubscriptionAmountOptionsType",
     "DlocalPIXSubscriptionAmountOptionsTypedDict",
     "DlocalPIXSubscriptionOptions",
+    "DlocalPIXSubscriptionOptionsFrequency",
     "DlocalPIXSubscriptionOptionsTypedDict",
     "DlocalUPIOptions",
     "DlocalUPIOptionsTypedDict",
-    "DlocalUPIRecurringInfoOptions",
-    "DlocalUPIRecurringInfoOptionsTypedDict",
-    "DlocalUPIWalletOptions",
-    "DlocalUPIWalletOptionsTypedDict",
+    "DlocalUPISubscriptionAmountOptions",
+    "DlocalUPISubscriptionAmountOptionsType",
+    "DlocalUPISubscriptionAmountOptionsTypedDict",
+    "DlocalUPISubscriptionOptions",
+    "DlocalUPISubscriptionOptionsFrequency",
+    "DlocalUPISubscriptionOptionsTypedDict",
     "DlocalWalletOptions",
     "DlocalWalletOptionsTypedDict",
     "EcommpayOptions",
@@ -2049,7 +2053,6 @@ __all__ = [
     "ForterAntiFraudOptionsDiscountCouponDiscountAmountTypedDict",
     "ForterAntiFraudOptionsDiscountTypedDict",
     "ForterAntiFraudOptionsTypedDict",
-    "Frequency",
     "GetAPIKeyPairRequest",
     "GetAPIKeyPairRequestTypedDict",
     "GetBuyerGlobals",
@@ -2691,7 +2694,6 @@ __all__ = [
     "SubMerchantAddressOptionsTypedDict",
     "SubMerchantOptions",
     "SubMerchantOptionsTypedDict",
-    "SubscriptionFrequencyUnit",
     "SuspendPaymentMethodNetworkTokenGlobals",
     "SuspendPaymentMethodNetworkTokenGlobalsTypedDict",
     "SuspendPaymentMethodNetworkTokenRequest",
@@ -3247,15 +3249,16 @@ _dynamic_imports: dict[str, str] = {
     "DlocalPIXSubscriptionAmountOptionsType": ".dlocalpixsubscriptionamountoptions",
     "DlocalPIXSubscriptionAmountOptionsTypedDict": ".dlocalpixsubscriptionamountoptions",
     "DlocalPIXSubscriptionOptions": ".dlocalpixsubscriptionoptions",
+    "DlocalPIXSubscriptionOptionsFrequency": ".dlocalpixsubscriptionoptions",
     "DlocalPIXSubscriptionOptionsTypedDict": ".dlocalpixsubscriptionoptions",
-    "Frequency": ".dlocalpixsubscriptionoptions",
     "DlocalUPIOptions": ".dlocalupioptions",
     "DlocalUPIOptionsTypedDict": ".dlocalupioptions",
-    "DlocalUPIRecurringInfoOptions": ".dlocalupirecurringinfooptions",
-    "DlocalUPIRecurringInfoOptionsTypedDict": ".dlocalupirecurringinfooptions",
-    "SubscriptionFrequencyUnit": ".dlocalupirecurringinfooptions",
-    "DlocalUPIWalletOptions": ".dlocalupiwalletoptions",
-    "DlocalUPIWalletOptionsTypedDict": ".dlocalupiwalletoptions",
+    "DlocalUPISubscriptionAmountOptions": ".dlocalupisubscriptionamountoptions",
+    "DlocalUPISubscriptionAmountOptionsType": ".dlocalupisubscriptionamountoptions",
+    "DlocalUPISubscriptionAmountOptionsTypedDict": ".dlocalupisubscriptionamountoptions",
+    "DlocalUPISubscriptionOptions": ".dlocalupisubscriptionoptions",
+    "DlocalUPISubscriptionOptionsFrequency": ".dlocalupisubscriptionoptions",
+    "DlocalUPISubscriptionOptionsTypedDict": ".dlocalupisubscriptionoptions",
     "DlocalWalletOptions": ".dlocalwalletoptions",
     "DlocalWalletOptionsTypedDict": ".dlocalwalletoptions",
     "EcommpayOptions": ".ecommpayoptions",

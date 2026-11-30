@@ -1,14 +1,14 @@
-# Frequency
+# DlocalPIXSubscriptionOptionsFrequency
 
 Indicates the frequency unit for the subscription. Allowed values are: `WEEKLY`, `MONTHLY`, `QUARTERLY`, `SEMI_ANNUAL`, `ANNUAL`.
 
 ## Example Usage
 
 ```python
-from gr4vy.models import Frequency
+from gr4vy.models import DlocalPIXSubscriptionOptionsFrequency
 
 # Open enum: unrecognized values are captured as UnrecognizedStr
-value: Frequency = "WEEKLY"
+value: DlocalPIXSubscriptionOptionsFrequency = "WEEKLY"
 ```
 
 

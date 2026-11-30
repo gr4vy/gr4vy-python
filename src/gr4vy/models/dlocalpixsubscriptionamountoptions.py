@@ -24,27 +24,27 @@ DlocalPIXSubscriptionAmountOptionsType = Union[
     ],
     UnrecognizedStr,
 ]
-r"""Indicates the amount type unit for the subscription. Allowed values are: `FIXED`, `VARIABLE`."""
+r"""Indicates the amount type for the subscription. Allowed values are: `FIXED`, `VARIABLE`."""
 
 
 class DlocalPIXSubscriptionAmountOptionsTypedDict(TypedDict):
     type: DlocalPIXSubscriptionAmountOptionsType
-    r"""Indicates the amount type unit for the subscription. Allowed values are: `FIXED`, `VARIABLE`."""
+    r"""Indicates the amount type for the subscription. Allowed values are: `FIXED`, `VARIABLE`."""
     min_value: Nullable[str]
     r"""Minimum payer enrollment limit, not minimum recurring charge amount."""
     value: NotRequired[Nullable[str]]
-    r"""Fixed subscription amount in local currency. Required only for fixed amount subscriptions depending on the payment method."""
+    r"""Fixed subscription amount in local currency. Required only for fixed amount subscriptions."""
 
 
 class DlocalPIXSubscriptionAmountOptions(BaseModel):
     type: DlocalPIXSubscriptionAmountOptionsType
-    r"""Indicates the amount type unit for the subscription. Allowed values are: `FIXED`, `VARIABLE`."""
+    r"""Indicates the amount type for the subscription. Allowed values are: `FIXED`, `VARIABLE`."""
 
     min_value: Nullable[str]
     r"""Minimum payer enrollment limit, not minimum recurring charge amount."""
 
     value: OptionalNullable[str] = UNSET
-    r"""Fixed subscription amount in local currency. Required only for fixed amount subscriptions depending on the payment method."""
+    r"""Fixed subscription amount in local currency. Required only for fixed amount subscriptions."""
 
     @model_serializer(mode="wrap")
     def _serialize_model_with_info(self, handler, info):
