@@ -4,6 +4,7 @@ from .basesdk import BaseSDK
 from .sdkconfiguration import SDKConfiguration
 from gr4vy import errors, models, utils
 from gr4vy._hooks import HookContext
+from gr4vy.network_token_enrollments import NetworkTokenEnrollments
 from gr4vy.three_ds_configuration import ThreeDsConfiguration
 from gr4vy.types import OptionalNullable, UNSET
 from gr4vy.utils import get_security_from_env
@@ -14,6 +15,7 @@ from typing import Any, Dict, Iterable, List, Mapping, Optional, Union
 
 class MerchantAccountsSDK(BaseSDK):
     three_ds_configuration: ThreeDsConfiguration
+    network_token_enrollments: NetworkTokenEnrollments
 
     def __init__(
         self, sdk_config: SDKConfiguration, parent_ref: Optional[object] = None
@@ -24,6 +26,9 @@ class MerchantAccountsSDK(BaseSDK):
 
     def _init_sdks(self):
         self.three_ds_configuration = ThreeDsConfiguration(
+            self.sdk_configuration, parent_ref=self.parent_ref
+        )
+        self.network_token_enrollments = NetworkTokenEnrollments(
             self.sdk_configuration, parent_ref=self.parent_ref
         )
 

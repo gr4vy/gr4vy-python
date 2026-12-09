@@ -1,19 +1,19 @@
 lockVersion: 2.0.0
 id: 833c6a67-4a4a-4ef1-ba24-165a29264e4a
 management:
-  docChecksum: 605131cbb1a53c4bbe198a58caa014d2
+  docChecksum: a512258327dcbdbcd3d94971b2bfd72e
   docVersion: 1.0.0
-  speakeasyVersion: 1.813.1
-  generationVersion: 2.969.4
-  releaseVersion: 2.4.48
-  configChecksum: 6ae9cc8c33310057016bc44ed1cb2224
+  speakeasyVersion: 1.814.1
+  generationVersion: 2.970.0
+  releaseVersion: 2.4.49
+  configChecksum: b302454a7587257d71681af584e1a28d
   repoURL: https://github.com/gr4vy/gr4vy-python.git
   installationURL: https://github.com/gr4vy/gr4vy-python.git
   published: true
 persistentEdits:
-  generation_id: a84835e6-3a0f-4a06-9b9e-4eb90e2dbf9a
-  pristine_commit_hash: b38e3d19f8d86aac9d9fe5d2289ff803a7e09f95
-  pristine_tree_hash: 4ce9251de2a6b11f1ec01e70d6d205a7e19b4e2e
+  generation_id: 09056b2e-13bf-49e8-a002-5282d06e2682
+  pristine_commit_hash: 83a0e48fdcbd71b964fd5a0e1f5a453a9cd9d861
+  pristine_tree_hash: 6b82fdb96fe40a1398f81d438b93aae930d55d3d
 features:
   python:
     additionalDependencies: 1.1.0
@@ -1055,6 +1055,10 @@ trackedFiles:
     id: 3f4cf4649282
     last_write_checksum: sha1:2789cfef4fcd6ec11bfd8b6166b7a773a8bbf887
     pristine_git_object: de24c86998d229d97c8007b2fed28240f8112b4b
+  docs/models/getnetworktokenenrollmentrequest.md:
+    id: d88efdf4d5c0
+    last_write_checksum: sha1:a32c3ff80b52f7c01c4df599dd16a89100b2c64c
+    pristine_git_object: 9a6b0d7db32c69fe19749bf020399cb8d6bd2b91
   docs/models/getpaymentlinkglobals.md:
     id: c71b0b7428ac
     last_write_checksum: sha1:ce55c681dd41902669f7661a43294984729aeac7
@@ -1731,6 +1735,22 @@ trackedFiles:
     id: 80049d323c66
     last_write_checksum: sha1:6e69bbff89a77e40aa3d649f132dbf2d9a326f66
     pristine_git_object: 48420316982c460cbb1fe6b2bee2dad114e1aaf2
+  docs/models/networktokenenrollment.md:
+    id: 607a5bcbd281
+    last_write_checksum: sha1:fea848ff7c9617374fb03f73ff883d19fbd4f8e7
+    pristine_git_object: 8518186049b7a3358f9ab6593a8774cd02e1203b
+  docs/models/networktokenenrollmentcreator.md:
+    id: ea8556794386
+    last_write_checksum: sha1:de13931f6687867139d6a67ec83adc52251462e9
+    pristine_git_object: f0511f51d8961b7f994717b8f8a25f63a61724f9
+  docs/models/networktokenenrollmenterrorcode.md:
+    id: c4227527e327
+    last_write_checksum: sha1:a0a37ba972287c1b31a5a79689a8777357dc281e
+    pristine_git_object: fdd5ebd4156dec2f49256adad01fdfd427809236
+  docs/models/networktokenenrollmentstatus.md:
+    id: 0b65d719e72a
+    last_write_checksum: sha1:c3d9e5d0797bbc863f25c4a20f18a347ff2bc75f
+    pristine_git_object: d2b95732830e9b457fc30f6e68669a01b7b3ce29
   docs/models/networktokenpaymentmethodcreate.md:
     id: c7bffa19bdbc
     last_write_checksum: sha1:0dabf9f8372dc0e363b413d37b3c6d0b0200e7bc
@@ -2891,6 +2911,10 @@ trackedFiles:
     id: 39108cecfab1
     last_write_checksum: sha1:9a6405e305d3b05d6efa4b04f26adcb45002abd3
     pristine_git_object: dd761e4ad530ffeb21f5a1bcf00a3fb3dea11400
+  docs/sdks/networktokenenrollments/README.md:
+    id: 69f0edd0c74c
+    last_write_checksum: sha1:caea8bf9f025b309dbdd24f65bcba59e96efdf65
+    pristine_git_object: 205a4d5af66556fcf865abcbc45dad629a1dd677
   docs/sdks/networktokenscryptogram/README.md:
     id: 7aef02dc3c54
     last_write_checksum: sha1:2bd59a41f491e446c2a9f41517c0de3ef630b626
@@ -2981,8 +3005,8 @@ trackedFiles:
     pristine_git_object: 3e38f1a929f7d6b1d6de74604aa87e3d8f010544
   pyproject.toml:
     id: 5d07e7d72637
-    last_write_checksum: sha1:83c79fb876c7f5022fbc7e6c5b9eaad35fd691cb
-    pristine_git_object: 9f4871a583ae561b1a11754c6a3e71d1f0122705
+    last_write_checksum: sha1:379f724ae08f16b97d1ad943ebf533deb9034aad
+    pristine_git_object: d08b2bbc44e55803c7966c9f37924b6edd74e9e2
   scripts/prepare_readme.py:
     id: e0c5957a6035
     last_write_checksum: sha1:63a92abbd1de3323613f0d4c1ae4412076577710
@@ -3009,8 +3033,8 @@ trackedFiles:
     pristine_git_object: f8ef109bb6a9dbe37d0a7092606176a0738986fd
   src/gr4vy/_version.py:
     id: 1b5ad1da47aa
-    last_write_checksum: sha1:65b7c8961f45fc91a4233f79473686a06d8833a9
-    pristine_git_object: ffed8af269395bc06ab3dea63a3fd455d4a54528
+    last_write_checksum: sha1:087ac4fcf0ceb76db9326b2b9ea42d86065db8c5
+    pristine_git_object: f42881aa70e50fa4412ae69b3742e274ad5f44ae
   src/gr4vy/account_updater.py:
     id: 6dc8f39e2fb9
     last_write_checksum: sha1:fabc79a59dd06fb927ce2d834fbafbcad5836a4b
@@ -3173,12 +3197,12 @@ trackedFiles:
     pristine_git_object: 76323f5cc11918d04b7ba4e7581ddbf3008db03d
   src/gr4vy/merchant_accounts_sdk.py:
     id: 6649e2875667
-    last_write_checksum: sha1:a7008a239cb3dc8595e71cd6ffc3922487ddeb8a
-    pristine_git_object: becb7dcefb2ea12bf3e199ed39ece68944623c13
+    last_write_checksum: sha1:d34131b9323ab9aacf7d0ef2e0a97240c0502a89
+    pristine_git_object: d921ada3dab0ab08b610a3faf68d336b9e2dc1f4
   src/gr4vy/models/__init__.py:
     id: 427cc7fddfe2
-    last_write_checksum: sha1:70f9e6722c7c4364cf73a48d6d343f032e4226d6
-    pristine_git_object: b9f3444e3beb27f8eaec61f3b96c69cc412b358a
+    last_write_checksum: sha1:0eea95111a9235d8d7c1802b9dd676b3256ed632
+    pristine_git_object: 98682d196f61037635928762cbaf75711eff2ab9
   src/gr4vy/models/accountsreceivablesreportspec.py:
     id: cc6a9368f988
     last_write_checksum: sha1:4f404eb37f5ce14315f1800a5a0c45964f87d7d3
@@ -3875,6 +3899,10 @@ trackedFiles:
     id: 7a9daa346d0d
     last_write_checksum: sha1:ae49f3ba71988821e0143db363f18a98475dce3a
     pristine_git_object: e947059a773715d315e7ce94b0ff3e4f1dc7da46
+  src/gr4vy/models/get_network_token_enrollmentop.py:
+    id: 77e03b40ef46
+    last_write_checksum: sha1:2375218ebbf81af9aea0ce71bdbf376a3dfd476c
+    pristine_git_object: 648ab50c44e16f24cf9dde764c8af9f507d22424
   src/gr4vy/models/get_payment_linkop.py:
     id: "750521910e18"
     last_write_checksum: sha1:b69b269023b53455f2592d32bf61c6351debaaf9
@@ -4283,6 +4311,22 @@ trackedFiles:
     id: 7edf1b72468f
     last_write_checksum: sha1:0a19ec52d46a962dfee63fcf33d1b48689312bde
     pristine_git_object: 580e44a50474bb6edfb4930cea413130ad765076
+  src/gr4vy/models/networktokenenrollment.py:
+    id: 81d4c49f7768
+    last_write_checksum: sha1:c72e18696f6a58971c8f5eb91578d7cbf4fe9a8b
+    pristine_git_object: 1f0c42bc4f59dc4263e9b075d823cdce08280939
+  src/gr4vy/models/networktokenenrollmentcreator.py:
+    id: 9deff8023f05
+    last_write_checksum: sha1:ff31c31231e5ba9f70f066b20a1687c1a09ade2a
+    pristine_git_object: 9ab5e6aed50c808c7891f95e9c0088ae409a4adb
+  src/gr4vy/models/networktokenenrollmenterrorcode.py:
+    id: 3c7c52475e9b
+    last_write_checksum: sha1:1632fc40442eff543878db1007684422ab20b41d
+    pristine_git_object: 3ea3db65d042cb436f1a2e844a0f1b4e6b85378d
+  src/gr4vy/models/networktokenenrollmentstatus.py:
+    id: 1138ad03d2ec
+    last_write_checksum: sha1:80b4b468488fc62c9af3a6031c3207ff7198c60e
+    pristine_git_object: ed9fe83b9d9a06386fc9e8a3cb8c072ab492e6bf
   src/gr4vy/models/networktokenpaymentmethodcreate.py:
     id: 8e1f48dc24db
     last_write_checksum: sha1:057d599b6cf7423bc68e8ba420261d13a0f07994
@@ -5139,6 +5183,10 @@ trackedFiles:
     id: 0beb9ad03264
     last_write_checksum: sha1:f2226dd6f1babc1a6412194034f6fc73287edcfe
     pristine_git_object: dbb0f8d5bc69e293ae1c281ae8fefc87d39d1126
+  src/gr4vy/network_token_enrollments.py:
+    id: c8598de06c00
+    last_write_checksum: sha1:74de7f8e133b43a7b99dbc08fa3d8d8502b54871
+    pristine_git_object: a5d18741496c8cda1030ea7c877cdb0da1720886
   src/gr4vy/network_tokens_cryptogram.py:
     id: 10c36dcaf885
     last_write_checksum: sha1:eb71c7457cdbab65f4f5bc43c74246c417f29db2
@@ -9655,8 +9703,44 @@ examples:
           application/json: {"type": "error", "code": "bad_gateway", "status": 502, "message": "Request could not be processed"}
         "504":
           application/json: {"type": "error", "code": "gateway_timeout", "status": 504, "message": "Request could not be processed"}
+  get_network_token_enrollment:
+    speakeasy-default-get-network-token-enrollment:
+      parameters:
+        path:
+          merchant_account_id: "merchant-12345"
+          network_token_enrollment_id: "b0a3c3f2-6a8e-4d2e-9a43-1f6f3b1c2d10"
+      responses:
+        "200":
+          application/json: {"type": "network-token-enrollment", "id": "b0a3c3f2-6a8e-4d2e-9a43-1f6f3b1c2d10", "merchant_account_id": "merchant-12345", "scheme": "visa", "status": "processing", "app_id": "89e15184-ec62-4c54-9921-5c4817c17487", "accept_existing_registration": false, "created_at": "2013-07-16T19:23:00.000+00:00", "updated_at": "2013-07-16T19:23:00.000+00:00"}
+        "400":
+          application/json: {"type": "error", "code": "bad_request", "status": 400, "message": "Request failed validation"}
+        "401":
+          application/json: {"type": "error", "code": "unauthorized", "status": 401, "message": "No valid API authentication found"}
+        "403":
+          application/json: {"type": "error", "code": "forbidden", "status": 403, "message": "Request failed validation"}
+        "404":
+          application/json: {"type": "error", "code": "not_found", "status": 404, "message": "The resource could not be found"}
+        "405":
+          application/json: {"type": "error", "code": "method_not_allowed", "status": 405, "message": "Method Not Allowed"}
+        "409":
+          application/json: {"type": "error", "code": "duplicate_record", "status": 409, "message": "Request failed validation"}
+        "422":
+          application/json: {}
+        "425":
+          application/json: {"type": "error", "code": "too_early", "status": 425, "message": "Request failed validation"}
+        "429":
+          application/json: {"type": "error", "code": "too_many_requests", "status": 429, "message": "Request failed validation"}
+        "500":
+          application/json: {"type": "error", "code": "server_error", "status": 500, "message": "Request could not be processed"}
+        "502":
+          application/json: {"type": "error", "code": "bad_gateway", "status": 502, "message": "Request could not be processed"}
+        "504":
+          application/json: {"type": "error", "code": "gateway_timeout", "status": 504, "message": "Request could not be processed"}
 examplesVersion: 1.0.2
 generatedTests: {}
+releaseNotes: |
+  ## Python SDK Changes:
+  * `gr4vy.merchant_accounts.network_token_enrollments.get()`: **Added**
 generatedFiles:
   - .gitattributes
   - .vscode/settings.json
