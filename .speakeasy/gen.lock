@@ -1,19 +1,19 @@
 lockVersion: 2.0.0
 id: 833c6a67-4a4a-4ef1-ba24-165a29264e4a
 management:
-  docChecksum: 2a7375f4577a2cd12edc93b28189b766
+  docChecksum: 14a9e213e9292ecee1b1abdfd99bad7e
   docVersion: 1.0.0
   speakeasyVersion: 1.814.2
   generationVersion: 2.970.2
-  releaseVersion: 2.4.50
-  configChecksum: e052aa792b472806f9527452df14d927
+  releaseVersion: 2.4.51
+  configChecksum: 545e9d2200a7018d154d275dc97fc17b
   repoURL: https://github.com/gr4vy/gr4vy-python.git
   installationURL: https://github.com/gr4vy/gr4vy-python.git
   published: true
 persistentEdits:
-  generation_id: c0634f19-f776-4cfa-9fb4-a7cccf596018
-  pristine_commit_hash: c0ac4c1aadd4b4915c399243e9a48f2735419b02
-  pristine_tree_hash: 3dae3414a8cd37ccb82042da8e27bcf4900da041
+  generation_id: 53975cfe-1519-494d-b560-dacf426f8e83
+  pristine_commit_hash: 8617d9c3f332dc88c8e383891572c2136b89a36b
+  pristine_tree_hash: be225433dd8ce5fcd26ff908ac8fe9a0a4d4cfa8
 features:
   python:
     additionalDependencies: 1.1.0
@@ -3017,8 +3017,8 @@ trackedFiles:
     pristine_git_object: 3e38f1a929f7d6b1d6de74604aa87e3d8f010544
   pyproject.toml:
     id: 5d07e7d72637
-    last_write_checksum: sha1:22f8067fca419062d671f8624420ea276c7e896e
-    pristine_git_object: bf09f9ae80d391e7e3f5e438104a230e846af82a
+    last_write_checksum: sha1:d72bbfff1042fabe27a6b575eaa8fce9ea03c373
+    pristine_git_object: 0dc864c9c162261bf1b8e22f69019b16e48a31e3
   scripts/prepare_readme.py:
     id: e0c5957a6035
     last_write_checksum: sha1:63a92abbd1de3323613f0d4c1ae4412076577710
@@ -3045,8 +3045,8 @@ trackedFiles:
     pristine_git_object: f8ef109bb6a9dbe37d0a7092606176a0738986fd
   src/gr4vy/_version.py:
     id: 1b5ad1da47aa
-    last_write_checksum: sha1:433069a8a7d67f0aaef291541190092b95f5663d
-    pristine_git_object: 88c42879da14472cbf9c39c59a94705571ab5e9a
+    last_write_checksum: sha1:52f9a47abf2f06837aa139957fc553a004f42062
+    pristine_git_object: a6d052cc23fdd40194a20a3d68cfa09ffce4539b
   src/gr4vy/account_updater.py:
     id: 6dc8f39e2fb9
     last_write_checksum: sha1:fabc79a59dd06fb927ce2d834fbafbcad5836a4b
@@ -9792,9 +9792,6 @@ examples:
           application/json: {"type": "error", "code": "gateway_timeout", "status": 504, "message": "Request could not be processed"}
 examplesVersion: 1.0.2
 generatedTests: {}
-releaseNotes: |
-  ## Python SDK Changes:
-  * `gr4vy.merchant_accounts.network_token_enrollments.list()`: **Added**
 generatedFiles:
   - .gitattributes
   - .vscode/settings.json
