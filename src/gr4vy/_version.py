@@ -3,10 +3,10 @@
 import importlib.metadata
 
 __title__: str = "gr4vy"
-__version__: str = "2.4.50"
+__version__: str = "2.4.51"
 __openapi_doc_version__: str = "1.0.0"
 __gen_version__: str = "2.970.2"
-__user_agent__: str = "speakeasy-sdk/python 2.4.50 2.970.2 1.0.0 gr4vy"
+__user_agent__: str = "speakeasy-sdk/python 2.4.51 2.970.2 1.0.0 gr4vy"
 
 try:
     if __package__ is not None:
