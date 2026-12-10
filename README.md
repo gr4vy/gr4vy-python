@@ -432,9 +432,10 @@ except ValueError as error:
 * [get](docs/sdks/merchantaccountssdk/README.md#get) - Get a merchant account
 * [update](docs/sdks/merchantaccountssdk/README.md#update) - Update a merchant account
 
-#### [MerchantAccounts.NetworkTokenEnrollments](docs/sdks/networktokenenrollments/README.md)
+#### [MerchantAccounts.NetworkTokenEnrollments](docs/sdks/merchantaccountsnetworktokenenrollments/README.md)
 
-* [get](docs/sdks/networktokenenrollments/README.md#get) - Get network token enrollment
+* [list](docs/sdks/merchantaccountsnetworktokenenrollments/README.md#list) - List network token enrollments
+* [get](docs/sdks/merchantaccountsnetworktokenenrollments/README.md#get) - Get network token enrollment
 
 #### [MerchantAccounts.ThreeDsConfiguration](docs/sdks/threedsconfiguration/README.md)
 
