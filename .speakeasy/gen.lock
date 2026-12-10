@@ -1,19 +1,19 @@
 lockVersion: 2.0.0
 id: 833c6a67-4a4a-4ef1-ba24-165a29264e4a
 management:
-  docChecksum: a512258327dcbdbcd3d94971b2bfd72e
+  docChecksum: 2a7375f4577a2cd12edc93b28189b766
   docVersion: 1.0.0
-  speakeasyVersion: 1.814.1
-  generationVersion: 2.970.0
-  releaseVersion: 2.4.49
-  configChecksum: b302454a7587257d71681af584e1a28d
+  speakeasyVersion: 1.814.2
+  generationVersion: 2.970.2
+  releaseVersion: 2.4.50
+  configChecksum: e052aa792b472806f9527452df14d927
   repoURL: https://github.com/gr4vy/gr4vy-python.git
   installationURL: https://github.com/gr4vy/gr4vy-python.git
   published: true
 persistentEdits:
-  generation_id: 09056b2e-13bf-49e8-a002-5282d06e2682
-  pristine_commit_hash: 83a0e48fdcbd71b964fd5a0e1f5a453a9cd9d861
-  pristine_tree_hash: 6b82fdb96fe40a1398f81d438b93aae930d55d3d
+  generation_id: c0634f19-f776-4cfa-9fb4-a7cccf596018
+  pristine_commit_hash: c0ac4c1aadd4b4915c399243e9a48f2735419b02
+  pristine_tree_hash: 3dae3414a8cd37ccb82042da8e27bcf4900da041
 features:
   python:
     additionalDependencies: 1.1.0
@@ -1467,6 +1467,14 @@ trackedFiles:
     id: dbf30b180e53
     last_write_checksum: sha1:6d8a04bf3af10435987ebb19c0c19d7fc2b71b7a
     pristine_git_object: 51f0824aed18cdd0d63654a5daed0521e7800efd
+  docs/models/listnetworktokenenrollmentsrequest.md:
+    id: 98ad6149740e
+    last_write_checksum: sha1:66fad497aede8f4d13ec427986c5d5a389731c32
+    pristine_git_object: 881de510d7dc36790e9d535b2c6a62b65bcb11ad
+  docs/models/listnetworktokenenrollmentsresponse.md:
+    id: 23da0510594b
+    last_write_checksum: sha1:07bdfdd407d6bde77a684171e04657ecb21b631a
+    pristine_git_object: f00511c3f1ec4f20df0e2b70605a97a5b02377cb
   docs/models/listpaymentlinksglobals.md:
     id: cbb925922a3f
     last_write_checksum: sha1:ec5d1699176feaf06224f08c5186f58866aa172d
@@ -1747,6 +1755,10 @@ trackedFiles:
     id: c4227527e327
     last_write_checksum: sha1:a0a37ba972287c1b31a5a79689a8777357dc281e
     pristine_git_object: fdd5ebd4156dec2f49256adad01fdfd427809236
+  docs/models/networktokenenrollments.md:
+    id: 7fc3cd6aebcd
+    last_write_checksum: sha1:1a602c97799b649c71c8e10f22c57d6aa496e6cd
+    pristine_git_object: 5a03e04dacb78eb66da94416086da4ee71f50d83
   docs/models/networktokenenrollmentstatus.md:
     id: 0b65d719e72a
     last_write_checksum: sha1:c3d9e5d0797bbc863f25c4a20f18a347ff2bc75f
@@ -2907,14 +2919,14 @@ trackedFiles:
     id: 7371cdc8b89a
     last_write_checksum: sha1:ee956a327b470a9796aaf0d4fca31e648205887e
     pristine_git_object: 0dc18cd9e52683bd1272284df08f2dea5c653420
+  docs/sdks/merchantaccountsnetworktokenenrollments/README.md:
+    id: 9e7f62318bdf
+    last_write_checksum: sha1:36baa92129f980f567b596d567681f779ba183ba
+    pristine_git_object: 02cf1c01e3a86276f56aaa3f746c04123f741555
   docs/sdks/merchantaccountssdk/README.md:
     id: 39108cecfab1
     last_write_checksum: sha1:9a6405e305d3b05d6efa4b04f26adcb45002abd3
     pristine_git_object: dd761e4ad530ffeb21f5a1bcf00a3fb3dea11400
-  docs/sdks/networktokenenrollments/README.md:
-    id: 69f0edd0c74c
-    last_write_checksum: sha1:caea8bf9f025b309dbdd24f65bcba59e96efdf65
-    pristine_git_object: 205a4d5af66556fcf865abcbc45dad629a1dd677
   docs/sdks/networktokenscryptogram/README.md:
     id: 7aef02dc3c54
     last_write_checksum: sha1:2bd59a41f491e446c2a9f41517c0de3ef630b626
@@ -3005,8 +3017,8 @@ trackedFiles:
     pristine_git_object: 3e38f1a929f7d6b1d6de74604aa87e3d8f010544
   pyproject.toml:
     id: 5d07e7d72637
-    last_write_checksum: sha1:379f724ae08f16b97d1ad943ebf533deb9034aad
-    pristine_git_object: d08b2bbc44e55803c7966c9f37924b6edd74e9e2
+    last_write_checksum: sha1:22f8067fca419062d671f8624420ea276c7e896e
+    pristine_git_object: bf09f9ae80d391e7e3f5e438104a230e846af82a
   scripts/prepare_readme.py:
     id: e0c5957a6035
     last_write_checksum: sha1:63a92abbd1de3323613f0d4c1ae4412076577710
@@ -3033,8 +3045,8 @@ trackedFiles:
     pristine_git_object: f8ef109bb6a9dbe37d0a7092606176a0738986fd
   src/gr4vy/_version.py:
     id: 1b5ad1da47aa
-    last_write_checksum: sha1:087ac4fcf0ceb76db9326b2b9ea42d86065db8c5
-    pristine_git_object: f42881aa70e50fa4412ae69b3742e274ad5f44ae
+    last_write_checksum: sha1:433069a8a7d67f0aaef291541190092b95f5663d
+    pristine_git_object: 88c42879da14472cbf9c39c59a94705571ab5e9a
   src/gr4vy/account_updater.py:
     id: 6dc8f39e2fb9
     last_write_checksum: sha1:fabc79a59dd06fb927ce2d834fbafbcad5836a4b
@@ -3195,14 +3207,18 @@ trackedFiles:
     id: a7a503a0119f
     last_write_checksum: sha1:087288515b203a8feff6e91678371a2fbe0bea42
     pristine_git_object: 76323f5cc11918d04b7ba4e7581ddbf3008db03d
+  src/gr4vy/merchant_accounts_network_token_enrollments.py:
+    id: 76a02c53b8e4
+    last_write_checksum: sha1:0b53843e8a1cbc30f6b47298aff199c7403a7628
+    pristine_git_object: 78aff7a0a8bf427f681d4330c96e48e901d9b75c
   src/gr4vy/merchant_accounts_sdk.py:
     id: 6649e2875667
-    last_write_checksum: sha1:d34131b9323ab9aacf7d0ef2e0a97240c0502a89
-    pristine_git_object: d921ada3dab0ab08b610a3faf68d336b9e2dc1f4
+    last_write_checksum: sha1:943985b5e007756f78e863c9c40ca6772f1cf521
+    pristine_git_object: 5257e4fea43c0c1ea04ceec62f5ebc19d5c67579
   src/gr4vy/models/__init__.py:
     id: 427cc7fddfe2
-    last_write_checksum: sha1:0eea95111a9235d8d7c1802b9dd676b3256ed632
-    pristine_git_object: 98682d196f61037635928762cbaf75711eff2ab9
+    last_write_checksum: sha1:26865d30a52063210faa92c4b8830b901a67b344
+    pristine_git_object: 03de6a821d4c15e19e468ba9d52359d7b8966711
   src/gr4vy/models/accountsreceivablesreportspec.py:
     id: cc6a9368f988
     last_write_checksum: sha1:4f404eb37f5ce14315f1800a5a0c45964f87d7d3
@@ -4155,6 +4171,10 @@ trackedFiles:
     id: aea0a640417a
     last_write_checksum: sha1:52ca6e0bdd2933b02bcd7af40ccf94af8f7b3764
     pristine_git_object: 7d91b30f8965a36b697c5dac172eb7c1897b9194
+  src/gr4vy/models/list_network_token_enrollmentsop.py:
+    id: 58203cc5b3ac
+    last_write_checksum: sha1:2b6f12ce6cb71ab946981f9958cad014347d53b8
+    pristine_git_object: 30dd497fa919258a8e8835c05f505a0e7b3d7c49
   src/gr4vy/models/list_payment_linksop.py:
     id: f4a8f650ccc2
     last_write_checksum: sha1:b68aeb6c46b95ef05fb4d4792b57e728cbd12d49
@@ -4323,6 +4343,10 @@ trackedFiles:
     id: 3c7c52475e9b
     last_write_checksum: sha1:1632fc40442eff543878db1007684422ab20b41d
     pristine_git_object: 3ea3db65d042cb436f1a2e844a0f1b4e6b85378d
+  src/gr4vy/models/networktokenenrollments.py:
+    id: ae064e0bab5d
+    last_write_checksum: sha1:791407a506f9a2684bcbbf0a8e298907c16dbaae
+    pristine_git_object: fa5bf6ba7d584952ebefdaf4f1204919c8ba3804
   src/gr4vy/models/networktokenenrollmentstatus.py:
     id: 1138ad03d2ec
     last_write_checksum: sha1:80b4b468488fc62c9af3a6031c3207ff7198c60e
@@ -5183,10 +5207,6 @@ trackedFiles:
     id: 0beb9ad03264
     last_write_checksum: sha1:f2226dd6f1babc1a6412194034f6fc73287edcfe
     pristine_git_object: dbb0f8d5bc69e293ae1c281ae8fefc87d39d1126
-  src/gr4vy/network_token_enrollments.py:
-    id: c8598de06c00
-    last_write_checksum: sha1:74de7f8e133b43a7b99dbc08fa3d8d8502b54871
-    pristine_git_object: a5d18741496c8cda1030ea7c877cdb0da1720886
   src/gr4vy/network_tokens_cryptogram.py:
     id: 10c36dcaf885
     last_write_checksum: sha1:eb71c7457cdbab65f4f5bc43c74246c417f29db2
@@ -9736,11 +9756,45 @@ examples:
           application/json: {"type": "error", "code": "bad_gateway", "status": 502, "message": "Request could not be processed"}
         "504":
           application/json: {"type": "error", "code": "gateway_timeout", "status": 504, "message": "Request could not be processed"}
+  list_network_token_enrollments:
+    speakeasy-default-list-network-token-enrollments:
+      parameters:
+        path:
+          merchant_account_id: "merchant-12345"
+        query:
+          limit: 20
+      responses:
+        "200":
+          application/json: {"items": [{"type": "network-token-enrollment", "id": "b0a3c3f2-6a8e-4d2e-9a43-1f6f3b1c2d10", "merchant_account_id": "merchant-12345", "scheme": "visa", "status": "succeeded", "app_id": "89e15184-ec62-4c54-9921-5c4817c17487", "accept_existing_registration": false, "created_at": "2013-07-16T19:23:00.000+00:00", "updated_at": "2013-07-16T19:23:00.000+00:00"}], "limit": 20}
+        "400":
+          application/json: {"type": "error", "code": "bad_request", "status": 400, "message": "Request failed validation"}
+        "401":
+          application/json: {"type": "error", "code": "unauthorized", "status": 401, "message": "No valid API authentication found"}
+        "403":
+          application/json: {"type": "error", "code": "forbidden", "status": 403, "message": "Request failed validation"}
+        "404":
+          application/json: {"type": "error", "code": "not_found", "status": 404, "message": "The resource could not be found"}
+        "405":
+          application/json: {"type": "error", "code": "method_not_allowed", "status": 405, "message": "Method Not Allowed"}
+        "409":
+          application/json: {"type": "error", "code": "duplicate_record", "status": 409, "message": "Request failed validation"}
+        "422":
+          application/json: {}
+        "425":
+          application/json: {"type": "error", "code": "too_early", "status": 425, "message": "Request failed validation"}
+        "429":
+          application/json: {"type": "error", "code": "too_many_requests", "status": 429, "message": "Request failed validation"}
+        "500":
+          application/json: {"type": "error", "code": "server_error", "status": 500, "message": "Request could not be processed"}
+        "502":
+          application/json: {"type": "error", "code": "bad_gateway", "status": 502, "message": "Request could not be processed"}
+        "504":
+          application/json: {"type": "error", "code": "gateway_timeout", "status": 504, "message": "Request could not be processed"}
 examplesVersion: 1.0.2
 generatedTests: {}
 releaseNotes: |
   ## Python SDK Changes:
-  * `gr4vy.merchant_accounts.network_token_enrollments.get()`: **Added**
+  * `gr4vy.merchant_accounts.network_token_enrollments.list()`: **Added**
 generatedFiles:
   - .gitattributes
   - .vscode/settings.json
