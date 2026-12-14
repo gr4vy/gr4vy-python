@@ -1,19 +1,19 @@
 lockVersion: 2.0.0
 id: 833c6a67-4a4a-4ef1-ba24-165a29264e4a
 management:
-  docChecksum: 14a9e213e9292ecee1b1abdfd99bad7e
+  docChecksum: dd6859a51de16cb6516f9fa81bf01574
   docVersion: 1.0.0
   speakeasyVersion: 1.814.3
   generationVersion: 2.973.1
-  releaseVersion: 2.4.51
-  configChecksum: 013bb31b29bead105bbdff58f2b62329
+  releaseVersion: 2.4.52
+  configChecksum: a5d56a1a03cb48330466a5aee7dcfcb0
   repoURL: https://github.com/gr4vy/gr4vy-python.git
   installationURL: https://github.com/gr4vy/gr4vy-python.git
   published: true
 persistentEdits:
-  generation_id: 95a77826-4210-42e2-8e58-da2283816aac
-  pristine_commit_hash: 63f7341e0ab96c1c4a64eb3f8da5a249b88c96c8
-  pristine_tree_hash: 1f9be4c704628b0d803f81886796ab3da7b4464f
+  generation_id: 17572884-76f9-41f2-9669-d69c38c91342
+  pristine_commit_hash: 859052b496777726d74f63865d0611cb142d7a12
+  pristine_tree_hash: 457029f9edea1e07c1f059a4f67673467e8cb987
 features:
   python:
     additionalDependencies: 1.1.0
@@ -369,8 +369,8 @@ trackedFiles:
     pristine_git_object: 9f7f4d437617b8f84069f06ed1df0910dc266f5f
   docs/models/canceltransactionrequest.md:
     id: 61d9cbde2835
-    last_write_checksum: sha1:524c6900c2acc3f651c3b04133c2a8e188be1c5c
-    pristine_git_object: 96d68ad7351ecc8574234588ced040650e9482c0
+    last_write_checksum: sha1:21880cc4668b067cecd304c66bbc741a1fec5098
+    pristine_git_object: 3e7c3ecb8218f4a4b18b351486197ec3ce435f68
   docs/models/capture.md:
     id: 4b03c62f1b7a
     last_write_checksum: sha1:54ff978fd76c7efa1ca1cbd49bb8fb68bbcf002b
@@ -2993,8 +2993,8 @@ trackedFiles:
     pristine_git_object: 4391ee9a0b2262da60b9df31becd42a8d1578cc4
   docs/sdks/transactions/README.md:
     id: 85592abe3c6b
-    last_write_checksum: sha1:de8a434d9c1314cbf2bab773b69e747a6906e4b0
-    pristine_git_object: 6b498e8ffaf3545aa938d308a9768ff12c5c42ff
+    last_write_checksum: sha1:cc326d6a2a3d24ffb2c69554e4c38d7e2cc5a97c
+    pristine_git_object: af57de2c34c71482d4de051e8d15f2e405b8eca8
   docs/sdks/transactionsrefunds/README.md:
     id: c6a0400f5020
     last_write_checksum: sha1:4220ee3c4beecfc66ffee865890dbd4aba78ff6d
@@ -3017,8 +3017,8 @@ trackedFiles:
     pristine_git_object: 3e38f1a929f7d6b1d6de74604aa87e3d8f010544
   pyproject.toml:
     id: 5d07e7d72637
-    last_write_checksum: sha1:d72bbfff1042fabe27a6b575eaa8fce9ea03c373
-    pristine_git_object: 0dc864c9c162261bf1b8e22f69019b16e48a31e3
+    last_write_checksum: sha1:3c1e02123f054d597c7b132a6d4ca7d7030e5d32
+    pristine_git_object: 882f04846a02f2f8f8854ab28fc1af03ac955ee4
   scripts/prepare_readme.py:
     id: e0c5957a6035
     last_write_checksum: sha1:63a92abbd1de3323613f0d4c1ae4412076577710
@@ -3045,8 +3045,8 @@ trackedFiles:
     pristine_git_object: f8ef109bb6a9dbe37d0a7092606176a0738986fd
   src/gr4vy/_version.py:
     id: 1b5ad1da47aa
-    last_write_checksum: sha1:18d9a8c8994a1abbf264a0fb06e9c5dc9e46e753
-    pristine_git_object: bcbff187c652b2b1aa09065064078158acf12dcb
+    last_write_checksum: sha1:029ea8388b84ba8bcddd928ff97b265afb900d97
+    pristine_git_object: a446adb58e01b759beb57d09e2f81e7a7cc568ec
   src/gr4vy/account_updater.py:
     id: 6dc8f39e2fb9
     last_write_checksum: sha1:fabc79a59dd06fb927ce2d834fbafbcad5836a4b
@@ -3433,8 +3433,8 @@ trackedFiles:
     pristine_git_object: 7f3ae4056ba4267e3b953c2610f71dab82e5e068
   src/gr4vy/models/cancel_transactionop.py:
     id: 27dd21a4397b
-    last_write_checksum: sha1:6c0dd88ccbe7e408b8f563fb1afaf80af867f56b
-    pristine_git_object: 467f4e7d403a1b308c324ac4318d765e006e7967
+    last_write_checksum: sha1:a839b764298521575711234f236a67d0dae77631
+    pristine_git_object: 9f966e6045935a31a391a033eff70f464885b646
   src/gr4vy/models/cancelstatus.py:
     id: fd0bb4552679
     last_write_checksum: sha1:6f647f7206ea26da7e069f81d033d10decd6271b
@@ -5285,8 +5285,8 @@ trackedFiles:
     pristine_git_object: 1bf1fe5162561e909510a79dd04f48b18966afce
   src/gr4vy/transactions.py:
     id: 88da8fa0ed7f
-    last_write_checksum: sha1:375de16947b5abe6e7b8179a9a4a7200f97a7056
-    pristine_git_object: 7630f331960fc7c5db19eb5a31df0c352ae98288
+    last_write_checksum: sha1:42c9f7f2d5ef13c7e5816e4282aa5b063672d94b
+    pristine_git_object: a96d7acd69cedac43966f804e3049a7ff3590b0e
   src/gr4vy/transactions_refund_settlements.py:
     id: 6f9e238e4fed
     last_write_checksum: sha1:6b508563a131071dc9a496499715e08a8c031418
@@ -9792,6 +9792,9 @@ examples:
           application/json: {"type": "error", "code": "gateway_timeout", "status": 504, "message": "Request could not be processed"}
 examplesVersion: 1.0.2
 generatedTests: {}
+releaseNotes: |
+  ## Python SDK Changes:
+  * `gr4vy.transactions.cancel()`:  `request.idempotency_key` **Added**
 generatedFiles:
   - .gitattributes
   - .vscode/settings.json

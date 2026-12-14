@@ -2672,6 +2672,7 @@ class Transactions(BaseSDK):
         *,
         transaction_id: str,
         merchant_account_id: Optional[str] = None,
+        idempotency_key: OptionalNullable[str] = UNSET,
         retries: OptionalNullable[utils.RetryConfig] = UNSET,
         server_url: Optional[str] = None,
         timeout_ms: Optional[int] = None,
@@ -2683,6 +2684,7 @@ class Transactions(BaseSDK):
 
         :param transaction_id: The ID of the transaction
         :param merchant_account_id: The ID of the merchant account to use for this request.
+        :param idempotency_key: A unique key that identifies this request. Providing this header will make this an idempotent request. We recommend using V4 UUIDs, or another random string with enough entropy to avoid collisions.
         :param retries: Override the default retry configuration for this method
         :param server_url: Override the default server URL for this method
         :param timeout_ms: Override the default request timeout configuration for this method in milliseconds
@@ -2701,6 +2703,7 @@ class Transactions(BaseSDK):
         request = models.CancelTransactionRequest(
             transaction_id=transaction_id,
             merchant_account_id=merchant_account_id,
+            idempotency_key=idempotency_key,
         )
 
         req = self._build_request(
@@ -2803,6 +2806,7 @@ class Transactions(BaseSDK):
         *,
         transaction_id: str,
         merchant_account_id: Optional[str] = None,
+        idempotency_key: OptionalNullable[str] = UNSET,
         retries: OptionalNullable[utils.RetryConfig] = UNSET,
         server_url: Optional[str] = None,
         timeout_ms: Optional[int] = None,
@@ -2814,6 +2818,7 @@ class Transactions(BaseSDK):
 
         :param transaction_id: The ID of the transaction
         :param merchant_account_id: The ID of the merchant account to use for this request.
+        :param idempotency_key: A unique key that identifies this request. Providing this header will make this an idempotent request. We recommend using V4 UUIDs, or another random string with enough entropy to avoid collisions.
         :param retries: Override the default retry configuration for this method
         :param server_url: Override the default server URL for this method
         :param timeout_ms: Override the default request timeout configuration for this method in milliseconds
@@ -2832,6 +2837,7 @@ class Transactions(BaseSDK):
         request = models.CancelTransactionRequest(
             transaction_id=transaction_id,
             merchant_account_id=merchant_account_id,
+            idempotency_key=idempotency_key,
         )
 
         req = self._build_request_async(
