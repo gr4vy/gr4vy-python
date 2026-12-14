@@ -73,6 +73,7 @@ from gr4vy.types import (
 from gr4vy.types.basemodel import current_filtered_dump
 import pydantic
 from pydantic import model_serializer
+from typing import Any, Dict
 from typing_extensions import Annotated, NotRequired, TypedDict
 
 
@@ -123,6 +124,12 @@ class TransactionConnectionOptionsTypedDict(TypedDict):
     r"""Custom options to be passed to the `chaseorbital-bank` connector."""
     chaseorbital_card: NotRequired[Nullable[ChaseOptionsTypedDict]]
     r"""Custom options to be passed to the `chaseorbital-card` connector."""
+    custom_custom_push: NotRequired[Nullable[Dict[str, Any]]]
+    r"""Custom options to be passed to the `custom-custom_push` connector."""
+    custom_custom_redirect: NotRequired[Nullable[Dict[str, Any]]]
+    r"""Custom options to be passed to the `custom-custom_redirect` connector."""
+    custom_custom_tokenize: NotRequired[Nullable[Dict[str, Any]]]
+    r"""Custom options to be passed to the `custom-custom_tokenize` connector."""
     cybersource_anti_fraud: NotRequired[Nullable[CybersourceAntiFraudOptionsTypedDict]]
     r"""Custom options to be passed to the `cybersource-anti-fraud` connector."""
     cybersource_card: NotRequired[Nullable[CybersourceCardOptionsTypedDict]]
@@ -334,6 +341,21 @@ class TransactionConnectionOptions(BaseModel):
         OptionalNullable[ChaseOptions], pydantic.Field(alias="chaseorbital-card")
     ] = UNSET
     r"""Custom options to be passed to the `chaseorbital-card` connector."""
+
+    custom_custom_push: Annotated[
+        OptionalNullable[Dict[str, Any]], pydantic.Field(alias="custom-custom_push")
+    ] = UNSET
+    r"""Custom options to be passed to the `custom-custom_push` connector."""
+
+    custom_custom_redirect: Annotated[
+        OptionalNullable[Dict[str, Any]], pydantic.Field(alias="custom-custom_redirect")
+    ] = UNSET
+    r"""Custom options to be passed to the `custom-custom_redirect` connector."""
+
+    custom_custom_tokenize: Annotated[
+        OptionalNullable[Dict[str, Any]], pydantic.Field(alias="custom-custom_tokenize")
+    ] = UNSET
+    r"""Custom options to be passed to the `custom-custom_tokenize` connector."""
 
     cybersource_anti_fraud: Annotated[
         OptionalNullable[CybersourceAntiFraudOptions],
@@ -609,6 +631,9 @@ class TransactionConnectionOptions(BaseModel):
                 "braintree-card",
                 "chaseorbital-bank",
                 "chaseorbital-card",
+                "custom-custom_push",
+                "custom-custom_redirect",
+                "custom-custom_tokenize",
                 "cybersource-anti-fraud",
                 "cybersource-card",
                 "cybersource-ideal",
@@ -683,6 +708,9 @@ class TransactionConnectionOptions(BaseModel):
                 "braintree-card",
                 "chaseorbital-bank",
                 "chaseorbital-card",
+                "custom-custom_push",
+                "custom-custom_redirect",
+                "custom-custom_tokenize",
                 "cybersource-anti-fraud",
                 "cybersource-card",
                 "cybersource-ideal",

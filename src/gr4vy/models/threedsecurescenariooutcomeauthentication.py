@@ -14,6 +14,7 @@ ThreeDSecureScenarioOutcomeAuthenticationTransactionStatus = Union[
         "R",
         "U",
         "C",
+        "I",
         "timeout",
     ],
     UnrecognizedStr,

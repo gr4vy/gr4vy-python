@@ -1,19 +1,19 @@
 lockVersion: 2.0.0
 id: 833c6a67-4a4a-4ef1-ba24-165a29264e4a
 management:
-  docChecksum: dd6859a51de16cb6516f9fa81bf01574
+  docChecksum: 7b50a4370cc2eae83ad931e4da340974
   docVersion: 1.0.0
   speakeasyVersion: 1.814.3
   generationVersion: 2.973.1
-  releaseVersion: 2.4.52
-  configChecksum: a5d56a1a03cb48330466a5aee7dcfcb0
+  releaseVersion: 2.4.53
+  configChecksum: a01ad212ced2097d54d57c4e8d9e7fcd
   repoURL: https://github.com/gr4vy/gr4vy-python.git
   installationURL: https://github.com/gr4vy/gr4vy-python.git
   published: true
 persistentEdits:
-  generation_id: 17572884-76f9-41f2-9669-d69c38c91342
-  pristine_commit_hash: 859052b496777726d74f63865d0611cb142d7a12
-  pristine_tree_hash: 457029f9edea1e07c1f059a4f67673467e8cb987
+  generation_id: fa600a29-ee92-4fc4-94ad-047d4786ed2c
+  pristine_commit_hash: b0f14f028ff25b1e855c0c8ca795df5340a5b143
+  pristine_tree_hash: 4db69220db94d5e6de5ef8c0c9e0869dc727b3b3
 features:
   python:
     additionalDependencies: 1.1.0
@@ -2489,16 +2489,16 @@ trackedFiles:
     pristine_git_object: 96bd6308267f7a9ff7e59d0e83e5c85cc1dbbf57
   docs/models/threedsecurescenariooutcome.md:
     id: c50999fee162
-    last_write_checksum: sha1:2c273349a63eb578402130ccda1e0bba220a0d7d
-    pristine_git_object: 833ed65f7473e61c9cd10cb7010e501a0b079c7e
+    last_write_checksum: sha1:6d44417e9c7343776c287178c8b5999b5136bb6a
+    pristine_git_object: ca717c84f497c9dbe13e1d9b470b790000d71307
   docs/models/threedsecurescenariooutcomeauthentication.md:
     id: 3c3e3953794a
-    last_write_checksum: sha1:de610b3a61f254edc5cf09285eed0fbd88136f55
-    pristine_git_object: 7b81d360b2e15ee28cd59d2408e6008ff956c5f0
+    last_write_checksum: sha1:2305d861f3eb05a67b517bdbb4d9847462494538
+    pristine_git_object: c1f810cbb07db2bd29caae07f9c6d4d9468973c2
   docs/models/threedsecurescenariooutcomeauthenticationtransactionstatus.md:
     id: 917e6b7d96cd
-    last_write_checksum: sha1:b96106eabc55886e484d5ff7b59e9b9fba352b9f
-    pristine_git_object: dad4ecb46f72a57ec4ec829d0c853871c00cb828
+    last_write_checksum: sha1:addaa30cba34f4e76e2f6edff7947803af5a5fd5
+    pristine_git_object: 2836a2ec43aaf79431a15f4f1583ff1f0639a384
   docs/models/threedsecurescenariooutcomeresult.md:
     id: fbdb7bf7e938
     last_write_checksum: sha1:675a0e47deadcf130769d8d026a9151412d3b234
@@ -2581,8 +2581,8 @@ trackedFiles:
     pristine_git_object: e602a67e734781d6191b3d7877be574779918646
   docs/models/transactionconnectionoptions.md:
     id: 4c92c21f3107
-    last_write_checksum: sha1:5d849ff85ef49533d81c1baffcbb43e2135affcf
-    pristine_git_object: 85c4ed3218ff246c82d305de7dd2011776b8bec6
+    last_write_checksum: sha1:905cd4cb2ba8ba6cc01b09afd65f12b0e2f81600
+    pristine_git_object: f7d690368991d68c9237ed9339134006bf7f4bdc
   docs/models/transactioncreate.md:
     id: 2eccca1e0d3d
     last_write_checksum: sha1:1ea9c882d238d1a0b302925e50ab5200ba00b58b
@@ -3017,8 +3017,8 @@ trackedFiles:
     pristine_git_object: 3e38f1a929f7d6b1d6de74604aa87e3d8f010544
   pyproject.toml:
     id: 5d07e7d72637
-    last_write_checksum: sha1:3c1e02123f054d597c7b132a6d4ca7d7030e5d32
-    pristine_git_object: 882f04846a02f2f8f8854ab28fc1af03ac955ee4
+    last_write_checksum: sha1:a37d45807a29aadf6559539d790ce6128da5efb1
+    pristine_git_object: 6018f662f353ef243db963e82114514ce590db37
   scripts/prepare_readme.py:
     id: e0c5957a6035
     last_write_checksum: sha1:63a92abbd1de3323613f0d4c1ae4412076577710
@@ -3045,8 +3045,8 @@ trackedFiles:
     pristine_git_object: f8ef109bb6a9dbe37d0a7092606176a0738986fd
   src/gr4vy/_version.py:
     id: 1b5ad1da47aa
-    last_write_checksum: sha1:029ea8388b84ba8bcddd928ff97b265afb900d97
-    pristine_git_object: a446adb58e01b759beb57d09e2f81e7a7cc568ec
+    last_write_checksum: sha1:ecd41fe3a5786511a8358fd69a67eae907c0c591
+    pristine_git_object: d15cee15510d25f5861c88d519b089faff12dad2
   src/gr4vy/account_updater.py:
     id: 6dc8f39e2fb9
     last_write_checksum: sha1:fabc79a59dd06fb927ce2d834fbafbcad5836a4b
@@ -4945,12 +4945,12 @@ trackedFiles:
     pristine_git_object: cbbfbec849cb6b23670c2e560961d39a33d2e135
   src/gr4vy/models/threedsecurescenariooutcome.py:
     id: af534db9523b
-    last_write_checksum: sha1:aa376849ee2d6a887f1452088ffa8f66936df0e1
-    pristine_git_object: ae8cdafea4438bf1326747c14f6e9858e9b01b6f
+    last_write_checksum: sha1:d14890e802f9a486196d647cdf01e1be57fae94f
+    pristine_git_object: 37a7b1bbf47670db5c97be5d99438a19db4eb3b9
   src/gr4vy/models/threedsecurescenariooutcomeauthentication.py:
     id: f963dbe8f490
-    last_write_checksum: sha1:a59bc301f8f5c096cd4bb845dad88644569b4b54
-    pristine_git_object: b1cd48c8cc8c19bf39be92ec4f1c836a1fe57072
+    last_write_checksum: sha1:47fac4148ef071c7b603ab8eea26786e84e8f980
+    pristine_git_object: b82bd1ecac83e5a4981ddc21644636b0245e7c50
   src/gr4vy/models/threedsecurescenariooutcomeresult.py:
     id: cc7fc0bd3c28
     last_write_checksum: sha1:5870e3f1f7391e58db26ff6158304e0a771373bd
@@ -5017,8 +5017,8 @@ trackedFiles:
     pristine_git_object: c4b53b87f1d0edd5f26f934494cd6ada3010f4c4
   src/gr4vy/models/transactionconnectionoptions.py:
     id: e12dfa576d74
-    last_write_checksum: sha1:76babd70ecb86bb45c62f78ba05e6bd6f9e01556
-    pristine_git_object: 2e8db387fb4059d7cda4c460cd3dfd8bbe9b88aa
+    last_write_checksum: sha1:f5168b424dc5b93902306d00306743d24d15e1f2
+    pristine_git_object: 0952788fc600c6a74a13d9cd05e69007fb97c379
   src/gr4vy/models/transactioncreate.py:
     id: 640e0433670e
     last_write_checksum: sha1:8a2ac069bbaf557a17b99c01f8bde4574e350e3d
@@ -9792,9 +9792,7 @@ examples:
           application/json: {"type": "error", "code": "gateway_timeout", "status": 504, "message": "Request could not be processed"}
 examplesVersion: 1.0.2
 generatedTests: {}
-releaseNotes: |
-  ## Python SDK Changes:
-  * `gr4vy.transactions.cancel()`:  `request.idempotency_key` **Added**
+releaseNotes: "## Python SDK Changes:\n* `gr4vy.transactions.create()`:  `request.connection_options` **Changed**\n* `gr4vy.transactions.update()`:  `request.connection_options` **Changed**\n* `gr4vy.three_ds_scenarios.create()`: \n  *  `request.outcome.authentication.transaction_status.enum(i)` **Added**\n  *  `response.outcome.authentication.transaction_status.enum(i)` **Added**\n* `gr4vy.three_ds_scenarios.list()`:  `response.items[].outcome.authentication.transaction_status.enum(i)` **Added**\n* `gr4vy.three_ds_scenarios.update()`: \n  *  `request.outcome.authentication.transaction_status.enum(i)` **Added**\n  *  `response.outcome.authentication.transaction_status.enum(i)` **Added**\n* `gr4vy.payment_links.create()`:  `request.connection_options` **Changed**\n"
 generatedFiles:
   - .gitattributes
   - .vscode/settings.json

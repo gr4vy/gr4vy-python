@@ -28,7 +28,7 @@ class ThreeDSecureScenarioOutcomeTypedDict(TypedDict):
     version: NotRequired[Nullable[str]]
     r"""The version of 3DS which will be simulated."""
     result: NotRequired[Nullable[ThreeDSecureScenarioOutcomeResultTypedDict]]
-    r"""3DS result value. Required if authentication status is \"C\"."""
+    r"""3DS result value. Required if authentication status is \"C\", ignored otherwise."""
 
 
 class ThreeDSecureScenarioOutcome(BaseModel):
@@ -38,7 +38,7 @@ class ThreeDSecureScenarioOutcome(BaseModel):
     r"""The version of 3DS which will be simulated."""
 
     result: OptionalNullable[ThreeDSecureScenarioOutcomeResult] = UNSET
-    r"""3DS result value. Required if authentication status is \"C\"."""
+    r"""3DS result value. Required if authentication status is \"C\", ignored otherwise."""
 
     @model_serializer(mode="wrap")
     def _serialize_model_with_info(self, handler, info):
