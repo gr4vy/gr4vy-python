@@ -68,3 +68,31 @@ def test_three_ds_configuration(merchant):
         ),
         "merchant_accounts.three_ds_configuration.delete",
     )
+
+
+def test_network_token_enrollments(merchant):
+    """Create sends an http:// website, which the API rejects before it contacts
+    the card scheme, so the test never enrolls a merchant."""
+    enrollments = merchant.client.merchant_accounts.network_token_enrollments
+    mid = merchant.merchant_account_id
+
+    assert enrollments.list(merchant_account_id=mid) is not None
+
+    reach.reaches(
+        lambda: enrollments.create(
+            merchant_account_id=mid,
+            request_body={
+                "scheme": "mastercard",
+                "legal_name": "E2E Merchant Ltd",
+                "display_name": "E2E Merchant",
+                "website_url": "http://example.com",
+            },
+        ),
+        "merchant_accounts.network_token_enrollments.create",
+    )
+    reach.reaches(
+        lambda: enrollments.get(
+            merchant_account_id=mid, network_token_enrollment_id=MISSING_ID
+        ),
+        "merchant_accounts.network_token_enrollments.get",
+    )
