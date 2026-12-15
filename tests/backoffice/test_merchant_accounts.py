@@ -70,31 +70,34 @@ def test_three_ds_configuration(merchant):
     )
 
 
-def test_network_token_enrollments(merchant):
-    """The feature is off in the sandbox, so these answer 403. Create sends an
-    http:// website, so the test never enrolls a merchant if it is turned on."""
-    enrollments = merchant.client.merchant_accounts.network_token_enrollments
-    mid = merchant.merchant_account_id
+def test_network_token_enrollments(merchant, request):
+    """Enrolls a merchant of its own, because an enrollment turns on network tokens
+    for the whole merchant account. The sandbox simulates the card scheme."""
+    sdk = create_client(merchant.private_key)
+    account_id = secrets.token_hex(8)
 
-    reach.reaches(
-        lambda: enrollments.list(merchant_account_id=mid),
-        "merchant_accounts.network_token_enrollments.list",
+    request.addfinalizer(
+        lambda: delete_merchant_account(merchant.private_key, account_id)
     )
-    reach.reaches(
-        lambda: enrollments.create(
-            merchant_account_id=mid,
-            request_body={
-                "scheme": "mastercard",
-                "legal_name": "E2E Merchant Ltd",
-                "display_name": "E2E Merchant",
-                "website_url": "http://example.com",
-            },
-        ),
-        "merchant_accounts.network_token_enrollments.create",
+    sdk.merchant_accounts.create(id=account_id, display_name="Enrollment")
+
+    enrollments = sdk.merchant_accounts.network_token_enrollments
+    created = enrollments.create(
+        merchant_account_id=account_id,
+        request_body={
+            "scheme": "mastercard",
+            "legal_name": "E2E Merchant Ltd",
+            "display_name": "E2E Merchant",
+            "website_url": "https://www.example.com",
+        },
     )
-    reach.reaches(
-        lambda: enrollments.get(
-            merchant_account_id=mid, network_token_enrollment_id=MISSING_ID
-        ),
-        "merchant_accounts.network_token_enrollments.get",
+    assert created.scheme == "mastercard"
+    assert created.status == "succeeded"
+
+    listed = enrollments.list(merchant_account_id=account_id)
+    assert [item.id for item in listed.result.items] == [created.id]
+
+    fetched = enrollments.get(
+        merchant_account_id=account_id, network_token_enrollment_id=created.id
     )
+    assert fetched.id == created.id
