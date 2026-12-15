@@ -1,9 +1,9 @@
-speakeasyVersion: 1.814.3
+speakeasyVersion: 1.814.4
 sources:
     openapi:
         sourceNamespace: openapi
-        sourceRevisionDigest: sha256:2448ae34b20150deba238526f2452e432e49e3939b2b95bcf1144a2c36b0d8e5
-        sourceBlobDigest: sha256:29da04db83bc82cc7284bdecd416a31ece2ffabf264c1b65a634c165f01b3b90
+        sourceRevisionDigest: sha256:36b0020b330f5e9ceaffd7016457a40945be7b923da92bca8a30c6e3d6ae3c94
+        sourceBlobDigest: sha256:f8dde7cc5a457d14f4d024e5a4409ae32a7a8d7c0f8e4fe19bad1141251f9b79
         tags:
             - latest
             - 1.0.0
@@ -11,10 +11,10 @@ targets:
     python:
         source: openapi
         sourceNamespace: openapi
-        sourceRevisionDigest: sha256:2448ae34b20150deba238526f2452e432e49e3939b2b95bcf1144a2c36b0d8e5
-        sourceBlobDigest: sha256:29da04db83bc82cc7284bdecd416a31ece2ffabf264c1b65a634c165f01b3b90
+        sourceRevisionDigest: sha256:36b0020b330f5e9ceaffd7016457a40945be7b923da92bca8a30c6e3d6ae3c94
+        sourceBlobDigest: sha256:f8dde7cc5a457d14f4d024e5a4409ae32a7a8d7c0f8e4fe19bad1141251f9b79
         codeSamplesNamespace: openapi-python-code-samples
-        codeSamplesRevisionDigest: sha256:c28cca32b5bdb04379c13b0e93a764f7fac95211ec07713a636ac79ab0e943d4
+        codeSamplesRevisionDigest: sha256:26853603902a25ec59b6e8e4fd9d0f6a5a900ebb88f8d5a31ba109280ae15d14
 workflow:
     workflowVersion: 1.0.0
     speakeasyVersion: latest

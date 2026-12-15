@@ -80,8 +80,8 @@ class CreatePaymentMethodGlobals(BaseModel):
         return m
 
 
-BodyTypedDict = TypeAliasType(
-    "BodyTypedDict",
+CreatePaymentMethodBodyTypedDict = TypeAliasType(
+    "CreatePaymentMethodBodyTypedDict",
     Union[
         CheckoutSessionPaymentMethodCreateTypedDict,
         RedirectPaymentMethodCreateTypedDict,
@@ -94,8 +94,8 @@ BodyTypedDict = TypeAliasType(
 )
 
 
-Body = TypeAliasType(
-    "Body",
+CreatePaymentMethodBody = TypeAliasType(
+    "CreatePaymentMethodBody",
     Union[
         CheckoutSessionPaymentMethodCreate,
         RedirectPaymentMethodCreate,
@@ -109,14 +109,15 @@ Body = TypeAliasType(
 
 
 class CreatePaymentMethodRequestTypedDict(TypedDict):
-    request_body: BodyTypedDict
+    request_body: CreatePaymentMethodBodyTypedDict
     merchant_account_id: NotRequired[str]
     r"""The ID of the merchant account to use for this request."""
 
 
 class CreatePaymentMethodRequest(BaseModel):
     request_body: Annotated[
-        Body, FieldMetadata(request=RequestMetadata(media_type="application/json"))
+        CreatePaymentMethodBody,
+        FieldMetadata(request=RequestMetadata(media_type="application/json")),
     ]
 
     merchant_account_id: Annotated[
