@@ -71,13 +71,15 @@ def test_three_ds_configuration(merchant):
 
 
 def test_network_token_enrollments(merchant):
-    """Create sends an http:// website, which the API rejects before it contacts
-    the card scheme, so the test never enrolls a merchant."""
+    """The feature is off in the sandbox, so these answer 403. Create sends an
+    http:// website, so the test never enrolls a merchant if it is turned on."""
     enrollments = merchant.client.merchant_accounts.network_token_enrollments
     mid = merchant.merchant_account_id
 
-    assert enrollments.list(merchant_account_id=mid) is not None
-
+    reach.reaches(
+        lambda: enrollments.list(merchant_account_id=mid),
+        "merchant_accounts.network_token_enrollments.list",
+    )
     reach.reaches(
         lambda: enrollments.create(
             merchant_account_id=mid,
