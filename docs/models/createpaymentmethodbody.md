@@ -1,4 +1,4 @@
-# Body
+# CreatePaymentMethodBody
 
 
 ## Supported Types

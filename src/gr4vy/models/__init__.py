@@ -274,6 +274,12 @@ if TYPE_CHECKING:
         CreateGooglePayDigitalWalletSessionRequest,
         CreateGooglePayDigitalWalletSessionRequestTypedDict,
     )
+    from .create_network_token_enrollmentop import (
+        CreateNetworkTokenEnrollmentBody,
+        CreateNetworkTokenEnrollmentBodyTypedDict,
+        CreateNetworkTokenEnrollmentRequest,
+        CreateNetworkTokenEnrollmentRequestTypedDict,
+    )
     from .create_payment_method_network_token_cryptogramop import (
         CreatePaymentMethodNetworkTokenCryptogramGlobals,
         CreatePaymentMethodNetworkTokenCryptogramGlobalsTypedDict,
@@ -293,8 +299,8 @@ if TYPE_CHECKING:
         CreatePaymentMethodPaymentServiceTokenRequestTypedDict,
     )
     from .create_payment_methodop import (
-        Body,
-        BodyTypedDict,
+        CreatePaymentMethodBody,
+        CreatePaymentMethodBodyTypedDict,
         CreatePaymentMethodGlobals,
         CreatePaymentMethodGlobalsTypedDict,
         CreatePaymentMethodRequest,
@@ -997,6 +1003,10 @@ if TYPE_CHECKING:
         MastercardCardOptions,
         MastercardCardOptionsTypedDict,
     )
+    from .mastercardnetworktokenenrollmentcreate import (
+        MastercardNetworkTokenEnrollmentCreate,
+        MastercardNetworkTokenEnrollmentCreateTypedDict,
+    )
     from .mattildatapioptions import MattildaTapiOptions, MattildaTapiOptionsTypedDict
     from .merchantaccount import MerchantAccount, MerchantAccountTypedDict
     from .merchantaccountcreate import (
@@ -1049,6 +1059,17 @@ if TYPE_CHECKING:
     from .networktokenenrollment import (
         NetworkTokenEnrollment,
         NetworkTokenEnrollmentTypedDict,
+    )
+    from .networktokenenrollmentacquirer import (
+        NetworkTokenEnrollmentAcquirer,
+        NetworkTokenEnrollmentAcquirerTypedDict,
+    )
+    from .networktokenenrollmentbusinessidentification import (
+        NetworkTokenEnrollmentBusinessIdentification,
+        NetworkTokenEnrollmentBusinessIdentificationTypedDict,
+    )
+    from .networktokenenrollmentbusinessidentificationtype import (
+        NetworkTokenEnrollmentBusinessIdentificationType,
     )
     from .networktokenenrollmentcreator import (
         NetworkTokenEnrollmentCreator,
@@ -1629,6 +1650,10 @@ if TYPE_CHECKING:
         VerifyPaymentServiceCredentialsRequestTypedDict,
     )
     from .verifycredentials import VerifyCredentials, VerifyCredentialsTypedDict
+    from .visanetworktokenenrollmentcreate import (
+        VisaNetworkTokenEnrollmentCreate,
+        VisaNetworkTokenEnrollmentCreateTypedDict,
+    )
     from .void_transactionop import (
         Response200VoidTransaction,
         Response200VoidTransactionTypedDict,
@@ -1760,8 +1785,6 @@ __all__ = [
     "BaseBankPaymentMethodCreateTypedDict",
     "BillingDetails",
     "BillingDetailsTypedDict",
-    "Body",
-    "BodyTypedDict",
     "BraintreeDynamicDataFieldsOptions",
     "BraintreeDynamicDataFieldsOptionsTypedDict",
     "BraintreeOptions",
@@ -1873,6 +1896,12 @@ __all__ = [
     "CreateGooglePayDigitalWalletSessionGlobalsTypedDict",
     "CreateGooglePayDigitalWalletSessionRequest",
     "CreateGooglePayDigitalWalletSessionRequestTypedDict",
+    "CreateNetworkTokenEnrollmentBody",
+    "CreateNetworkTokenEnrollmentBodyTypedDict",
+    "CreateNetworkTokenEnrollmentRequest",
+    "CreateNetworkTokenEnrollmentRequestTypedDict",
+    "CreatePaymentMethodBody",
+    "CreatePaymentMethodBodyTypedDict",
     "CreatePaymentMethodGlobals",
     "CreatePaymentMethodGlobalsTypedDict",
     "CreatePaymentMethodNetworkTokenCryptogramGlobals",
@@ -2391,6 +2420,8 @@ __all__ = [
     "LocTypedDict",
     "MastercardCardOptions",
     "MastercardCardOptionsTypedDict",
+    "MastercardNetworkTokenEnrollmentCreate",
+    "MastercardNetworkTokenEnrollmentCreateTypedDict",
     "MattildaTapiOptions",
     "MattildaTapiOptionsTypedDict",
     "MerchantAccount",
@@ -2428,6 +2459,11 @@ __all__ = [
     "NetworkTokenCreate",
     "NetworkTokenCreateTypedDict",
     "NetworkTokenEnrollment",
+    "NetworkTokenEnrollmentAcquirer",
+    "NetworkTokenEnrollmentAcquirerTypedDict",
+    "NetworkTokenEnrollmentBusinessIdentification",
+    "NetworkTokenEnrollmentBusinessIdentificationType",
+    "NetworkTokenEnrollmentBusinessIdentificationTypedDict",
     "NetworkTokenEnrollmentCreator",
     "NetworkTokenEnrollmentCreatorTypedDict",
     "NetworkTokenEnrollmentErrorCode",
@@ -2902,6 +2938,8 @@ __all__ = [
     "VerifyPaymentServiceCredentialsGlobalsTypedDict",
     "VerifyPaymentServiceCredentialsRequest",
     "VerifyPaymentServiceCredentialsRequestTypedDict",
+    "VisaNetworkTokenEnrollmentCreate",
+    "VisaNetworkTokenEnrollmentCreateTypedDict",
     "VoidStatus",
     "VoidTransactionGlobals",
     "VoidTransactionGlobalsTypedDict",
@@ -3135,6 +3173,10 @@ _dynamic_imports: dict[str, str] = {
     "CreateGooglePayDigitalWalletSessionGlobalsTypedDict": ".create_google_pay_digital_wallet_sessionop",
     "CreateGooglePayDigitalWalletSessionRequest": ".create_google_pay_digital_wallet_sessionop",
     "CreateGooglePayDigitalWalletSessionRequestTypedDict": ".create_google_pay_digital_wallet_sessionop",
+    "CreateNetworkTokenEnrollmentBody": ".create_network_token_enrollmentop",
+    "CreateNetworkTokenEnrollmentBodyTypedDict": ".create_network_token_enrollmentop",
+    "CreateNetworkTokenEnrollmentRequest": ".create_network_token_enrollmentop",
+    "CreateNetworkTokenEnrollmentRequestTypedDict": ".create_network_token_enrollmentop",
     "CreatePaymentMethodNetworkTokenCryptogramGlobals": ".create_payment_method_network_token_cryptogramop",
     "CreatePaymentMethodNetworkTokenCryptogramGlobalsTypedDict": ".create_payment_method_network_token_cryptogramop",
     "CreatePaymentMethodNetworkTokenCryptogramRequest": ".create_payment_method_network_token_cryptogramop",
@@ -3147,8 +3189,8 @@ _dynamic_imports: dict[str, str] = {
     "CreatePaymentMethodPaymentServiceTokenGlobalsTypedDict": ".create_payment_method_payment_service_tokenop",
     "CreatePaymentMethodPaymentServiceTokenRequest": ".create_payment_method_payment_service_tokenop",
     "CreatePaymentMethodPaymentServiceTokenRequestTypedDict": ".create_payment_method_payment_service_tokenop",
-    "Body": ".create_payment_methodop",
-    "BodyTypedDict": ".create_payment_methodop",
+    "CreatePaymentMethodBody": ".create_payment_methodop",
+    "CreatePaymentMethodBodyTypedDict": ".create_payment_methodop",
     "CreatePaymentMethodGlobals": ".create_payment_methodop",
     "CreatePaymentMethodGlobalsTypedDict": ".create_payment_methodop",
     "CreatePaymentMethodRequest": ".create_payment_methodop",
@@ -3655,6 +3697,8 @@ _dynamic_imports: dict[str, str] = {
     "ListTransactionsResponseTypedDict": ".list_transactionsop",
     "MastercardCardOptions": ".mastercardcardoptions",
     "MastercardCardOptionsTypedDict": ".mastercardcardoptions",
+    "MastercardNetworkTokenEnrollmentCreate": ".mastercardnetworktokenenrollmentcreate",
+    "MastercardNetworkTokenEnrollmentCreateTypedDict": ".mastercardnetworktokenenrollmentcreate",
     "MattildaTapiOptions": ".mattildatapioptions",
     "MattildaTapiOptionsTypedDict": ".mattildatapioptions",
     "MerchantAccount": ".merchantaccount",
@@ -3693,6 +3737,11 @@ _dynamic_imports: dict[str, str] = {
     "NetworkTokenCreateTypedDict": ".networktokencreate",
     "NetworkTokenEnrollment": ".networktokenenrollment",
     "NetworkTokenEnrollmentTypedDict": ".networktokenenrollment",
+    "NetworkTokenEnrollmentAcquirer": ".networktokenenrollmentacquirer",
+    "NetworkTokenEnrollmentAcquirerTypedDict": ".networktokenenrollmentacquirer",
+    "NetworkTokenEnrollmentBusinessIdentification": ".networktokenenrollmentbusinessidentification",
+    "NetworkTokenEnrollmentBusinessIdentificationTypedDict": ".networktokenenrollmentbusinessidentification",
+    "NetworkTokenEnrollmentBusinessIdentificationType": ".networktokenenrollmentbusinessidentificationtype",
     "NetworkTokenEnrollmentCreator": ".networktokenenrollmentcreator",
     "NetworkTokenEnrollmentCreatorTypedDict": ".networktokenenrollmentcreator",
     "NetworkTokenEnrollmentErrorCode": ".networktokenenrollmenterrorcode",
@@ -4164,6 +4213,8 @@ _dynamic_imports: dict[str, str] = {
     "VerifyPaymentServiceCredentialsRequestTypedDict": ".verify_payment_service_credentialsop",
     "VerifyCredentials": ".verifycredentials",
     "VerifyCredentialsTypedDict": ".verifycredentials",
+    "VisaNetworkTokenEnrollmentCreate": ".visanetworktokenenrollmentcreate",
+    "VisaNetworkTokenEnrollmentCreateTypedDict": ".visanetworktokenenrollmentcreate",
     "Response200VoidTransaction": ".void_transactionop",
     "Response200VoidTransactionTypedDict": ".void_transactionop",
     "VoidTransactionGlobals": ".void_transactionop",

@@ -397,7 +397,9 @@ class PaymentMethodsSDK(BaseSDK):
     def create(
         self,
         *,
-        request_body: Union[models.Body, models.BodyTypedDict],
+        request_body: Union[
+            models.CreatePaymentMethodBody, models.CreatePaymentMethodBodyTypedDict
+        ],
         merchant_account_id: Optional[str] = None,
         retries: OptionalNullable[utils.RetryConfig] = UNSET,
         server_url: Optional[str] = None,
@@ -427,7 +429,9 @@ class PaymentMethodsSDK(BaseSDK):
 
         request = models.CreatePaymentMethodRequest(
             merchant_account_id=merchant_account_id,
-            request_body=utils.get_pydantic_model(request_body, models.Body),
+            request_body=utils.get_pydantic_model(
+                request_body, models.CreatePaymentMethodBody
+            ),
         )
 
         req = self._build_request(
@@ -447,7 +451,11 @@ class PaymentMethodsSDK(BaseSDK):
             ),
             security=self.sdk_configuration.security,
             get_serialized_body=lambda: utils.serialize_request_body(
-                request.request_body, False, False, "json", models.Body
+                request.request_body,
+                False,
+                False,
+                "json",
+                models.CreatePaymentMethodBody,
             ),
             allow_empty_value=None,
             timeout_ms=timeout_ms,
@@ -531,7 +539,9 @@ class PaymentMethodsSDK(BaseSDK):
     async def create_async(
         self,
         *,
-        request_body: Union[models.Body, models.BodyTypedDict],
+        request_body: Union[
+            models.CreatePaymentMethodBody, models.CreatePaymentMethodBodyTypedDict
+        ],
         merchant_account_id: Optional[str] = None,
         retries: OptionalNullable[utils.RetryConfig] = UNSET,
         server_url: Optional[str] = None,
@@ -561,7 +571,9 @@ class PaymentMethodsSDK(BaseSDK):
 
         request = models.CreatePaymentMethodRequest(
             merchant_account_id=merchant_account_id,
-            request_body=utils.get_pydantic_model(request_body, models.Body),
+            request_body=utils.get_pydantic_model(
+                request_body, models.CreatePaymentMethodBody
+            ),
         )
 
         req = self._build_request_async(
@@ -581,7 +593,11 @@ class PaymentMethodsSDK(BaseSDK):
             ),
             security=self.sdk_configuration.security,
             get_serialized_body=lambda: utils.serialize_request_body(
-                request.request_body, False, False, "json", models.Body
+                request.request_body,
+                False,
+                False,
+                "json",
+                models.CreatePaymentMethodBody,
             ),
             allow_empty_value=None,
             timeout_ms=timeout_ms,
