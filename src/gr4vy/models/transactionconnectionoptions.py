@@ -206,6 +206,8 @@ class TransactionConnectionOptionsTypedDict(TypedDict):
     r"""Custom options to be passed to the `ryft-card` connector."""
     stripe_affirm: NotRequired[Nullable[StripeOptionsTypedDict]]
     r"""Custom options to be passed to the `stripe-affirm` connector."""
+    stripe_bancontact: NotRequired[Nullable[StripeOptionsTypedDict]]
+    r"""Custom options to be passed to the `stripe-bancontact` connector."""
     stripe_card: NotRequired[Nullable[StripeCardOptionsTypedDict]]
     r"""Custom options to be passed to the `stripe-card` connector."""
     stripe_klarna: NotRequired[Nullable[StripeOptionsTypedDict]]
@@ -555,6 +557,11 @@ class TransactionConnectionOptions(BaseModel):
     ] = UNSET
     r"""Custom options to be passed to the `stripe-affirm` connector."""
 
+    stripe_bancontact: Annotated[
+        OptionalNullable[StripeOptions], pydantic.Field(alias="stripe-bancontact")
+    ] = UNSET
+    r"""Custom options to be passed to the `stripe-bancontact` connector."""
+
     stripe_card: Annotated[
         OptionalNullable[StripeCardOptions], pydantic.Field(alias="stripe-card")
     ] = UNSET
@@ -672,6 +679,7 @@ class TransactionConnectionOptions(BaseModel):
                 "riskified-anti-fraud",
                 "ryft-card",
                 "stripe-affirm",
+                "stripe-bancontact",
                 "stripe-card",
                 "stripe-klarna",
                 "stripe-onelink",
@@ -749,6 +757,7 @@ class TransactionConnectionOptions(BaseModel):
                 "riskified-anti-fraud",
                 "ryft-card",
                 "stripe-affirm",
+                "stripe-bancontact",
                 "stripe-card",
                 "stripe-klarna",
                 "stripe-onelink",

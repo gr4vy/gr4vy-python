@@ -1,19 +1,19 @@
 lockVersion: 2.0.0
 id: 833c6a67-4a4a-4ef1-ba24-165a29264e4a
 management:
-  docChecksum: a517f25e2b58a9a937a992270f2fdc6a
+  docChecksum: 9ef751d52c624df0faf86a99477183e8
   docVersion: 1.0.0
   speakeasyVersion: 1.814.4
   generationVersion: 2.973.3
-  releaseVersion: 2.4.54
-  configChecksum: 2628b9cca5feae8441e00cb9ed7e6599
+  releaseVersion: 2.4.55
+  configChecksum: ebedc154827a6ca2ec2f8f5fd03190b3
   repoURL: https://github.com/gr4vy/gr4vy-python.git
   installationURL: https://github.com/gr4vy/gr4vy-python.git
   published: true
 persistentEdits:
-  generation_id: e25d01ab-0692-4667-880b-2ac3ad2f3b29
-  pristine_commit_hash: 523506a58274367513b358ff7c75f7ae72632ab2
-  pristine_tree_hash: a0ae272626174dcd0e13b2edefcec593d8bac002
+  generation_id: c0cf3706-de9e-4589-9af3-a7ee8b5bc75c
+  pristine_commit_hash: 252b3ae54fd0a3c1df9896e219d38270e10c3d9f
+  pristine_tree_hash: 1f08d0b7398a91619f3e994bc4eba4184d53158f
 features:
   python:
     additionalDependencies: 1.1.0
@@ -2605,8 +2605,8 @@ trackedFiles:
     pristine_git_object: e602a67e734781d6191b3d7877be574779918646
   docs/models/transactionconnectionoptions.md:
     id: 4c92c21f3107
-    last_write_checksum: sha1:905cd4cb2ba8ba6cc01b09afd65f12b0e2f81600
-    pristine_git_object: f7d690368991d68c9237ed9339134006bf7f4bdc
+    last_write_checksum: sha1:13a8345737a09a6abf70385fca92b7f5824b2b8f
+    pristine_git_object: 2e2317b1209afb7aa3127935fc34db1933f8a65c
   docs/models/transactioncreate.md:
     id: 2eccca1e0d3d
     last_write_checksum: sha1:1ea9c882d238d1a0b302925e50ab5200ba00b58b
@@ -3045,8 +3045,8 @@ trackedFiles:
     pristine_git_object: 3e38f1a929f7d6b1d6de74604aa87e3d8f010544
   pyproject.toml:
     id: 5d07e7d72637
-    last_write_checksum: sha1:96c58e70e573504710d12f7e583b1386b8e4eb31
-    pristine_git_object: 0ea817520cab38b64aad32be155aa3f3033fa1a7
+    last_write_checksum: sha1:50949dbd12fd03f2dadeee0a66c9c9c64d3b9133
+    pristine_git_object: db4d7461d0d086e80ae61318704ea9e26d47399c
   scripts/prepare_readme.py:
     id: e0c5957a6035
     last_write_checksum: sha1:63a92abbd1de3323613f0d4c1ae4412076577710
@@ -3073,8 +3073,8 @@ trackedFiles:
     pristine_git_object: f8ef109bb6a9dbe37d0a7092606176a0738986fd
   src/gr4vy/_version.py:
     id: 1b5ad1da47aa
-    last_write_checksum: sha1:2aec27e217e760307042048410e86fa51804e7ec
-    pristine_git_object: a28adeb277c37c86d696fadc33894dc71e4caf53
+    last_write_checksum: sha1:9afaf9d70bc9dfdbdd4fe3f2c0b0fb39a5f906ac
+    pristine_git_object: 618ebb40bfcd52b6a6821f6b89b6bb665eadfd0c
   src/gr4vy/account_updater.py:
     id: 6dc8f39e2fb9
     last_write_checksum: sha1:fabc79a59dd06fb927ce2d834fbafbcad5836a4b
@@ -5065,8 +5065,8 @@ trackedFiles:
     pristine_git_object: c4b53b87f1d0edd5f26f934494cd6ada3010f4c4
   src/gr4vy/models/transactionconnectionoptions.py:
     id: e12dfa576d74
-    last_write_checksum: sha1:f5168b424dc5b93902306d00306743d24d15e1f2
-    pristine_git_object: 0952788fc600c6a74a13d9cd05e69007fb97c379
+    last_write_checksum: sha1:497dc9ff012f491e3890d1f44102195812efb834
+    pristine_git_object: d62b59b446939e79dc931efbe85beb32a3222c85
   src/gr4vy/models/transactioncreate.py:
     id: 640e0433670e
     last_write_checksum: sha1:8a2ac069bbaf557a17b99c01f8bde4574e350e3d
@@ -9878,9 +9878,7 @@ examples:
           application/json: {"type": "error", "code": "gateway_timeout", "status": 504, "message": "Request could not be processed"}
 examplesVersion: 1.0.2
 generatedTests: {}
-releaseNotes: |
-  ## Python SDK Changes:
-  * `gr4vy.merchant_accounts.network_token_enrollments.create()`: **Added**
+releaseNotes: "## Python SDK Changes:\n* `gr4vy.transactions.create()`: \n  *  `request.connection_options.stripe_bancontact` **Added**\n* `gr4vy.transactions.update()`: \n  *  `request.connection_options.stripe_bancontact` **Added**\n* `gr4vy.payment_links.create()`: \n  *  `request.connection_options.stripe_bancontact` **Added**\n"
 generatedFiles:
   - .gitattributes
   - .vscode/settings.json
