@@ -14,7 +14,7 @@ targets:
         sourceRevisionDigest: sha256:206983e7ef498cf0e9b525f89a98d401457a126297b7293eb5d816dbe7868a4d
         sourceBlobDigest: sha256:513b3356160403bb6669eb15e4def3361235eff347ccdd3ad9c6cafa86d4d157
         codeSamplesNamespace: openapi-python-code-samples
-        codeSamplesRevisionDigest: sha256:9de85d671a496447321a6cdac3253be2f475860e17872e6cfee6c0c369d952d5
+        codeSamplesRevisionDigest: sha256:c60110001852606691c31b5be4fe175f95bb91a0eff79c81db9228d54b52856e
 workflow:
     workflowVersion: 1.0.0
     speakeasyVersion: latest

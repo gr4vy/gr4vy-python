@@ -5,15 +5,15 @@ management:
   docVersion: 1.0.0
   speakeasyVersion: 1.814.4
   generationVersion: 2.973.3
-  releaseVersion: 2.4.55
-  configChecksum: ebedc154827a6ca2ec2f8f5fd03190b3
+  releaseVersion: 2.4.56
+  configChecksum: 9297a32e64a08d72083444cc96ea7b7e
   repoURL: https://github.com/gr4vy/gr4vy-python.git
   installationURL: https://github.com/gr4vy/gr4vy-python.git
   published: true
 persistentEdits:
-  generation_id: c0cf3706-de9e-4589-9af3-a7ee8b5bc75c
-  pristine_commit_hash: 252b3ae54fd0a3c1df9896e219d38270e10c3d9f
-  pristine_tree_hash: 1f08d0b7398a91619f3e994bc4eba4184d53158f
+  generation_id: 987c9393-b767-4830-8a25-0643a14f268c
+  pristine_commit_hash: 6e80813a2af5f8251bf696262a1ca6b4aa081e15
+  pristine_tree_hash: bdb9c4763a16891ae314e173d7e752ebaae8f0f8
 features:
   python:
     additionalDependencies: 1.1.0
@@ -3045,8 +3045,8 @@ trackedFiles:
     pristine_git_object: 3e38f1a929f7d6b1d6de74604aa87e3d8f010544
   pyproject.toml:
     id: 5d07e7d72637
-    last_write_checksum: sha1:50949dbd12fd03f2dadeee0a66c9c9c64d3b9133
-    pristine_git_object: db4d7461d0d086e80ae61318704ea9e26d47399c
+    last_write_checksum: sha1:8e693d89bfc269819f851dadf2a3934239d7c1d2
+    pristine_git_object: 85a4e16651baa3bd37a28b58f78a8f11a07be669
   scripts/prepare_readme.py:
     id: e0c5957a6035
     last_write_checksum: sha1:63a92abbd1de3323613f0d4c1ae4412076577710
@@ -3073,8 +3073,8 @@ trackedFiles:
     pristine_git_object: f8ef109bb6a9dbe37d0a7092606176a0738986fd
   src/gr4vy/_version.py:
     id: 1b5ad1da47aa
-    last_write_checksum: sha1:9afaf9d70bc9dfdbdd4fe3f2c0b0fb39a5f906ac
-    pristine_git_object: 618ebb40bfcd52b6a6821f6b89b6bb665eadfd0c
+    last_write_checksum: sha1:61e6cb4cf94cc726ff8419c5a48f45539943ffab
+    pristine_git_object: 36cf7f5e078405d03c495cfb4416c53f1fea2c11
   src/gr4vy/account_updater.py:
     id: 6dc8f39e2fb9
     last_write_checksum: sha1:fabc79a59dd06fb927ce2d834fbafbcad5836a4b
@@ -9878,7 +9878,6 @@ examples:
           application/json: {"type": "error", "code": "gateway_timeout", "status": 504, "message": "Request could not be processed"}
 examplesVersion: 1.0.2
 generatedTests: {}
-releaseNotes: "## Python SDK Changes:\n* `gr4vy.transactions.create()`: \n  *  `request.connection_options.stripe_bancontact` **Added**\n* `gr4vy.transactions.update()`: \n  *  `request.connection_options.stripe_bancontact` **Added**\n* `gr4vy.payment_links.create()`: \n  *  `request.connection_options.stripe_bancontact` **Added**\n"
 generatedFiles:
   - .gitattributes
   - .vscode/settings.json
