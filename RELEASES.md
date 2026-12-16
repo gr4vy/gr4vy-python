@@ -3019,3 +3019,13 @@ Based on:
 - [python v2.4.55] .
 ### Releases
 - [PyPI v2.4.55] https://pypi.org/project/gr4vy/2.4.55 - .
+
+## 2026-12-16 15:54:55
+### Changes
+Based on:
+- OpenAPI Doc  
+- Speakeasy CLI 1.814.4 (2.973.3) https://github.com/speakeasy-api/speakeasy
+### Generated
+- [python v2.4.56] .
+### Releases
+- [PyPI v2.4.56] https://pypi.org/project/gr4vy/2.4.56 - .

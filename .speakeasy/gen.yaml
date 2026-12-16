@@ -31,7 +31,7 @@ generation:
     generateNewTests: false
     skipResponseBodyAssertions: false
 python:
-  version: 2.4.55
+  version: 2.4.56
   additionalDependencies:
     dev:
       freezegun: ^1.5.1
