@@ -25,6 +25,7 @@ with Gr4vy(
 ) as g_client:
 
     res = g_client.merchant_accounts.network_token_enrollments.create(merchant_account_id="merchant-12345", request_body={
+        "accept_existing_registration": False,
         "scheme": "mastercard",
         "legal_name": "Example Brand Ltd",
         "display_name": "Example Brand",

@@ -23,7 +23,7 @@ from gr4vy.utils import validate_const
 import pydantic
 from pydantic import model_serializer
 from pydantic.functional_validators import AfterValidator
-from typing import Literal
+from typing import Literal, Optional
 from typing_extensions import Annotated, NotRequired, TypedDict
 
 
@@ -40,6 +40,8 @@ class VisaNetworkTokenEnrollmentCreateTypedDict(TypedDict):
     r"""The merchant's contact email address."""
     payment_app_name: str
     r"""The name of the merchant's payment application, sent to Visa as its profile name and client app ID."""
+    accept_existing_registration: NotRequired[bool]
+    r"""Accept a registration that already exists with the card scheme, whoever registered it, instead of failing with `already_registered`. For Visa, the enrollment then succeeds straight away; for Mastercard, the existing program is updated with the details sent."""
     scheme: Literal["visa"]
     r"""The card scheme to enroll the merchant account with."""
     business_identification: NotRequired[
@@ -69,6 +71,9 @@ class VisaNetworkTokenEnrollmentCreate(BaseModel):
     payment_app_name: str
     r"""The name of the merchant's payment application, sent to Visa as its profile name and client app ID."""
 
+    accept_existing_registration: Optional[bool] = False
+    r"""Accept a registration that already exists with the card scheme, whoever registered it, instead of failing with `already_registered`. For Visa, the enrollment then succeeds straight away; for Mastercard, the existing program is updated with the details sent."""
+
     SCHEME: Annotated[
         Annotated[Literal["visa"], AfterValidator(validate_const("visa"))],
         pydantic.Field(alias="scheme"),
@@ -88,7 +93,9 @@ class VisaNetworkTokenEnrollmentCreate(BaseModel):
         return serialize_with_info(self.serialize_model, handler, info)
 
     def serialize_model(self, handler):
-        optional_fields = set(["business_identification", "acquirer"])
+        optional_fields = set(
+            ["accept_existing_registration", "business_identification", "acquirer"]
+        )
         nullable_fields = set(["business_identification", "acquirer"])
         exclude_none = current_exclude_none()
         skip_filtered = exclude_none is False or current_filtered_dump()
