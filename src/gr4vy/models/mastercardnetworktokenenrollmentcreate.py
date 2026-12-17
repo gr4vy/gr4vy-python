@@ -15,7 +15,7 @@ from gr4vy.utils import validate_const
 import pydantic
 from pydantic import model_serializer
 from pydantic.functional_validators import AfterValidator
-from typing import Literal
+from typing import Literal, Optional
 from typing_extensions import Annotated, NotRequired, TypedDict
 
 
@@ -26,6 +26,8 @@ class MastercardNetworkTokenEnrollmentCreateTypedDict(TypedDict):
     r"""The merchant's name as shown to buyers."""
     website_url: str
     r"""The merchant's website. Must be an `https://` URL."""
+    accept_existing_registration: NotRequired[bool]
+    r"""Accept a registration that already exists with the card scheme, whoever registered it, instead of failing with `already_registered`. For Visa, the enrollment then succeeds straight away; for Mastercard, the existing program is updated with the details sent."""
     scheme: Literal["mastercard"]
     r"""The card scheme to enroll the merchant account with."""
     program_name: NotRequired[Nullable[str]]
@@ -47,6 +49,9 @@ class MastercardNetworkTokenEnrollmentCreate(BaseModel):
 
     website_url: str
     r"""The merchant's website. Must be an `https://` URL."""
+
+    accept_existing_registration: Optional[bool] = False
+    r"""Accept a registration that already exists with the card scheme, whoever registered it, instead of failing with `already_registered`. For Visa, the enrollment then succeeds straight away; for Mastercard, the existing program is updated with the details sent."""
 
     SCHEME: Annotated[
         Annotated[Literal["mastercard"], AfterValidator(validate_const("mastercard"))],
@@ -71,7 +76,15 @@ class MastercardNetworkTokenEnrollmentCreate(BaseModel):
         return serialize_with_info(self.serialize_model, handler, info)
 
     def serialize_model(self, handler):
-        optional_fields = set(["program_name", "city", "country", "contact_email"])
+        optional_fields = set(
+            [
+                "accept_existing_registration",
+                "program_name",
+                "city",
+                "country",
+                "contact_email",
+            ]
+        )
         nullable_fields = set(["program_name", "city", "country", "contact_email"])
         exclude_none = current_exclude_none()
         skip_filtered = exclude_none is False or current_filtered_dump()

@@ -1,19 +1,19 @@
 lockVersion: 2.0.0
 id: 833c6a67-4a4a-4ef1-ba24-165a29264e4a
 management:
-  docChecksum: 9ef751d52c624df0faf86a99477183e8
+  docChecksum: f0aac280c3ceef5458238ca51bd35c05
   docVersion: 1.0.0
-  speakeasyVersion: 1.814.4
-  generationVersion: 2.973.3
-  releaseVersion: 2.4.56
-  configChecksum: 9297a32e64a08d72083444cc96ea7b7e
+  speakeasyVersion: 1.814.6
+  generationVersion: 2.973.6
+  releaseVersion: 2.4.57
+  configChecksum: f50aca33daabac965b71d549790a5621
   repoURL: https://github.com/gr4vy/gr4vy-python.git
   installationURL: https://github.com/gr4vy/gr4vy-python.git
   published: true
 persistentEdits:
-  generation_id: 987c9393-b767-4830-8a25-0643a14f268c
-  pristine_commit_hash: 6e80813a2af5f8251bf696262a1ca6b4aa081e15
-  pristine_tree_hash: bdb9c4763a16891ae314e173d7e752ebaae8f0f8
+  generation_id: 8987dfa6-882e-45db-b498-47117b9879aa
+  pristine_commit_hash: b03fdc96262c1e2b287c7f11d63cde8317e2b124
+  pristine_tree_hash: 2021e5a30ec47bd36f9175d6d34df08e3a63850f
 features:
   python:
     additionalDependencies: 1.1.0
@@ -1673,8 +1673,8 @@ trackedFiles:
     pristine_git_object: 6ae324fd9af79e22fb21dd5584fe1fed6996b54a
   docs/models/mastercardnetworktokenenrollmentcreate.md:
     id: ad8ac9de539b
-    last_write_checksum: sha1:355bffff3c5304de262f0c3c95983fe3a5c9526f
-    pristine_git_object: ee7df472fc17a078e3f3d397b9ccca6384c45f9e
+    last_write_checksum: sha1:77dd3e41aa4a639f68f0cad15e3feeb0d0c7db04
+    pristine_git_object: 99efc5245b4f684cb53adfe99125ad441d651292
   docs/models/mattildatapioptions.md:
     id: 44ebba151746
     last_write_checksum: sha1:73b954f790bcac981542fdabf8f7bbbb4ff89cc9
@@ -2825,8 +2825,8 @@ trackedFiles:
     pristine_git_object: b9c2e29c5eed9dcf6abf840096e71a124996a24b
   docs/models/visanetworktokenenrollmentcreate.md:
     id: 48b42b2e4450
-    last_write_checksum: sha1:03242243738e709c3dc83721c6b0546348bfa014
-    pristine_git_object: 963b4f518969290907a64162867e05592d38b59d
+    last_write_checksum: sha1:72d9d8071aae3ba6c19df57c2d69d2278b6e43d2
+    pristine_git_object: b753f440fc04f01753db77ab91cb3f400c4a8cb0
   docs/models/voidablefield.md:
     id: 4b577f4a0cf9
     last_write_checksum: sha1:17bfb78d93b974f7945d94e9809fd106ece4e8e8
@@ -2949,8 +2949,8 @@ trackedFiles:
     pristine_git_object: 0dc18cd9e52683bd1272284df08f2dea5c653420
   docs/sdks/merchantaccountsnetworktokenenrollments/README.md:
     id: 9e7f62318bdf
-    last_write_checksum: sha1:9fca167f9270bd510003515f31c6a10627982ad1
-    pristine_git_object: 919a5551963b0f92623d27e8e09b97fcaf004ab9
+    last_write_checksum: sha1:dc4f1d8011fbc7d6b6dd304fe71830a954eef247
+    pristine_git_object: dd756ab81bf6b666562c077a6bb2d289652bfe88
   docs/sdks/merchantaccountssdk/README.md:
     id: 39108cecfab1
     last_write_checksum: sha1:9a6405e305d3b05d6efa4b04f26adcb45002abd3
@@ -3045,8 +3045,8 @@ trackedFiles:
     pristine_git_object: 3e38f1a929f7d6b1d6de74604aa87e3d8f010544
   pyproject.toml:
     id: 5d07e7d72637
-    last_write_checksum: sha1:8e693d89bfc269819f851dadf2a3934239d7c1d2
-    pristine_git_object: 85a4e16651baa3bd37a28b58f78a8f11a07be669
+    last_write_checksum: sha1:1be065ed6b27487a73fdf3652a53c928edf815b1
+    pristine_git_object: a71fc8001a28c130e2d0a1e7da7e94624409dd25
   scripts/prepare_readme.py:
     id: e0c5957a6035
     last_write_checksum: sha1:63a92abbd1de3323613f0d4c1ae4412076577710
@@ -3073,8 +3073,8 @@ trackedFiles:
     pristine_git_object: f8ef109bb6a9dbe37d0a7092606176a0738986fd
   src/gr4vy/_version.py:
     id: 1b5ad1da47aa
-    last_write_checksum: sha1:61e6cb4cf94cc726ff8419c5a48f45539943ffab
-    pristine_git_object: 36cf7f5e078405d03c495cfb4416c53f1fea2c11
+    last_write_checksum: sha1:d42a634098747ea24afaad3e721d44f179861fd2
+    pristine_git_object: 5a3224fe0f1b0398b86ea53d5a4ee58407f9b0a6
   src/gr4vy/account_updater.py:
     id: 6dc8f39e2fb9
     last_write_checksum: sha1:fabc79a59dd06fb927ce2d834fbafbcad5836a4b
@@ -4289,8 +4289,8 @@ trackedFiles:
     pristine_git_object: 43a5f3c1220cacc89e99bff4aca9a88237bac389
   src/gr4vy/models/mastercardnetworktokenenrollmentcreate.py:
     id: cf65cd5fecb0
-    last_write_checksum: sha1:f196eff6287115cbd33fdc5b19eac1eae655bd14
-    pristine_git_object: 547b294efee0972b583c0f1940996aa75a6b07bf
+    last_write_checksum: sha1:2b3e3f2120dc38bd4a7addab3d75d4dc4dcfe6ec
+    pristine_git_object: 25081b749ef101af0e3937b1c4a7e05b1b657d7a
   src/gr4vy/models/mattildatapioptions.py:
     id: 0f2489008cf3
     last_write_checksum: sha1:f8848401bdf0358252f6f185ca60b38c9f184027
@@ -5221,8 +5221,8 @@ trackedFiles:
     pristine_git_object: 839168a0304cd5ad0f8355edfab5ed906b949eb2
   src/gr4vy/models/visanetworktokenenrollmentcreate.py:
     id: 6b564b6a92e2
-    last_write_checksum: sha1:e3cebb1a934d5ac856c3660d43dd04a5fa69c3b5
-    pristine_git_object: c21adb273e31189ea2513f05ba284b8f88037864
+    last_write_checksum: sha1:be744131d67b7b81f17b90e0b525a6b058d8171c
+    pristine_git_object: 9a2ed75443d7b4d8c93f2a88a182f44ca5f3e7c6
   src/gr4vy/models/void_transactionop.py:
     id: 3d94c56a17e7
     last_write_checksum: sha1:8588c3be47f7af3181c3e53c8a78069ef6619291
@@ -9848,7 +9848,7 @@ examples:
         path:
           merchant_account_id: "merchant-12345"
       requestBody:
-        application/json: {"scheme": "mastercard", "legal_name": "Example Brand Ltd", "display_name": "Example Brand", "website_url": "https://www.example.com"}
+        application/json: {"accept_existing_registration": false, "scheme": "mastercard", "legal_name": "Example Brand Ltd", "display_name": "Example Brand", "website_url": "https://www.example.com"}
       responses:
         "201":
           application/json: {"type": "network-token-enrollment", "id": "b0a3c3f2-6a8e-4d2e-9a43-1f6f3b1c2d10", "merchant_account_id": "merchant-12345", "scheme": "visa", "status": "processing", "app_id": "89e15184-ec62-4c54-9921-5c4817c17487", "accept_existing_registration": false, "created_at": "2013-07-16T19:23:00.000+00:00", "updated_at": "2013-07-16T19:23:00.000+00:00"}
@@ -9878,6 +9878,9 @@ examples:
           application/json: {"type": "error", "code": "gateway_timeout", "status": 504, "message": "Request could not be processed"}
 examplesVersion: 1.0.2
 generatedTests: {}
+releaseNotes: |
+  ## Python SDK Changes:
+  * `gr4vy.merchant_accounts.network_token_enrollments.create()`:  `request_body` **Changed**
 generatedFiles:
   - .gitattributes
   - .vscode/settings.json
